@@ -8,3 +8,5 @@ data/raw/*
 data/clean/docs/
 data/clean/paragraphs.csv.gz
 data/Loughran-McDonald_MasterDictionary_*.csv
+data/scores/finbert_parts/
+data/scores/*_paragraphs.csv.gz
