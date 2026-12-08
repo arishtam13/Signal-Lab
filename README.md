@@ -2,7 +2,7 @@
 
 Does a change in the tone of a company's earnings release predict how its stock reacts, beyond what the reported numbers explain? This project scores 1,789 earnings releases from 75 S&P 500 companies (January 2021 onward) with three methods: a finance dictionary, FinBERT and a large language model. It grades each against hand-labeled passages and tests the scores against two-day abnormal stock returns.
 
-**Status:** weeks 1–2 done: 1,789 earnings releases collected for all 75 companies (median 24 per company). Next: cleaning the text.
+**Status:** weeks 1–2 done: 1,789 earnings releases collected for all 75 companies (median 24 per company). Week 3 done: 1,788 of 1,789 releases and 1,744 of 1,792 MD&A sections cleaned into 343,569 paragraphs, each flagged new or repeated vs. last quarter. (Missing MD&As are mostly 10-Ks that place MD&A in a separate annual-report exhibit.) Next: tone scoring.
 
 ## Pre-registration
 
@@ -22,6 +22,8 @@ export SEC_USER_AGENT="Your Name your@email.com"      # required by the SEC; Win
 python src/collect.py --tickers AAPL MSFT              # try two companies first
 python src/collect.py                                   # then all 75 (about 30-45 minutes)
 python src/collect.py --summary                         # check counts
+python src/clean.py                                     # week 3: clean text (20-40 minutes)
+python src/clean.py --show AAPL                         # read one cleaned release
 python -m pytest tests                                  # offline checks of the collection logic
 ```
 
@@ -42,6 +44,7 @@ data/filings.csv     one row per document (built by collect.py)
 src/config.py        settings
 src/edgar.py         polite EDGAR client: User-Agent, rate limit, retries, cache
 src/collect.py       weeks 1-2: find and download filings
+src/clean.py         week 3: release narratives and MD&A paragraphs, flagged new or repeated
 tests/               offline tests
 notebooks/           exploration
 site/                exports for the portfolio page

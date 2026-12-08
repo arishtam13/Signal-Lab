@@ -5,3 +5,5 @@ data/cache/
 data/raw/*
 !data/raw/.gitkeep
 .env
+data/clean/docs/
+data/clean/paragraphs.csv.gz
