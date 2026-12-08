@@ -7,3 +7,4 @@ data/raw/*
 .env
 data/clean/docs/
 data/clean/paragraphs.csv.gz
+data/Loughran-McDonald_MasterDictionary_*.csv
