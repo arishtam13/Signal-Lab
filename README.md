@@ -1,8 +1,8 @@
 # Signal Lab: does management's language move stocks?
 
-Does a change in the tone of a company's earnings release predict how its stock reacts, beyond what the reported numbers explain? This project scores about 1,500 earnings releases from 75 S&P 500 companies (fiscal 2021 onward) with three methods: a finance dictionary, FinBERT and a large language model. It grades each against hand-labeled passages and tests the scores against two-day abnormal stock returns.
+Does a change in the tone of a company's earnings release predict how its stock reacts, beyond what the reported numbers explain? This project scores 1,789 earnings releases from 75 S&P 500 companies (January 2021 onward) with three methods: a finance dictionary, FinBERT and a large language model. It grades each against hand-labeled passages and tests the scores against two-day abnormal stock returns.
 
-**Status:** week 2 of 8, collecting filings.
+**Status:** weeks 1–2 done: 1,789 earnings releases collected for all 75 companies (median 24 per company). Next: cleaning the text.
 
 ## Pre-registration
 
