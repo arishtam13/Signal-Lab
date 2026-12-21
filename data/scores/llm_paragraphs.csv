@@ -399,26 +399,26 @@ accession,para,llm_tone,guidance,reason
 0001551152-25-000011,43,3.0,none,Neutral collaboration and license agreement description.
 0001551152-25-000011,44,3.0,none,Neutral acquisition completion; 'strengthening' pipeline is the only positive note.
 0001551152-25-000011,46,1.0,none,Failed Phase 2 trials and a $3.5 billion impairment charge; clearly negative.
-0001551152-25-000011,47,,,
-0001551152-25-000011,49,,,
-0001551152-25-000011,50,,,
-0001551152-25-000011,51,,,
-0001551152-25-000026,6,,,
-0001551152-25-000026,7,,,
-0001551152-25-000026,8,,,
-0001551152-25-000026,27,,,
-0001551152-25-000026,35,,,
-0001551152-25-000026,36,,,
-0001551152-25-000026,37,,,
-0001551152-25-000026,38,,,
-0001551152-25-000026,39,,,
-0001551152-25-000026,40,,,
-0001551152-25-000026,41,,,
-0001551152-25-000026,42,,,
-0001551152-25-000026,43,,,
-0001551152-25-000036,7,,,
-0001551152-25-000036,8,,,
-0001551152-25-000036,35,,,
+0001551152-25-000011,47,4.0,none,Completed acquisition described as strengthening pipeline; positive but measured.
+0001551152-25-000011,49,4.0,maintained,"Reaffirms prior multi-year growth expectation; steady, measured confidence."
+0001551152-25-000011,50,5.0,raised,Raises Skyrizi and Rinvoq outlook by about $4 billion; strongly positive.
+0001551152-25-000011,51,4.0,none,Updates aesthetics growth outlook with a positive but restrained tone; no explicit raise.
+0001551152-25-000026,6,4.0,raised,"Raises EPS guidance range, partly offset by a disclosed IPR&D expense hit."
+0001551152-25-000026,7,3.0,none,Purely factual announcement that quarterly results were released.
+0001551152-25-000026,8,5.0,none,CEO says results were well ahead of expectations and an excellent start.
+0001551152-25-000026,27,3.0,none,Neutral reporting of GAAP and adjusted gross margin figures.
+0001551152-25-000026,35,3.0,none,Factual governance announcement about board chairman succession.
+0001551152-25-000026,36,4.0,none,Regulatory approval in EU described positively with measured wording.
+0001551152-25-000026,37,4.0,none,Final trial data show significant survival and progression benefits; positive but clinical.
+0001551152-25-000026,38,4.0,none,Collaboration announcement framed as combining expertise; mildly positive.
+0001551152-25-000026,39,3.0,none,Neutral filing announcement with product description.
+0001551152-25-000026,40,3.0,none,Neutral facility expansion announcement with no performance claims.
+0001551152-25-000026,41,4.0,none,Licensing deal called potential best-in-class with positive interim data; measured.
+0001551152-25-000026,42,4.0,none,FDA approval reported positively with factual supporting data.
+0001551152-25-000026,43,4.0,raised,Raises EPS guidance but adds caveats on IPR&D exclusions and tariff risk.
+0001551152-25-000036,7,3.0,none,Purely factual announcement that quarterly results were released.
+0001551152-25-000036,8,5.0,raised,"Calls quarter outstanding, cites substantial momentum, and raises full-year outlook."
+0001551152-25-000036,35,4.0,none,FDA first-in-class approval presented positively with measured language.
 0001551152-25-000036,36,4.0,none,"Positive pivotal topline results; primary and key secondary endpoints met, safety consistent."
 0001551152-25-000036,37,3.0,none,Neutral announcement of a definitive acquisition agreement with factual deal details.
 0001551152-25-000036,38,4.0,none,Phase 3 primary endpoint met and all secondaries significant; measured positive language.
@@ -799,26 +799,26 @@ accession,para,llm_tone,guidance,reason
 0001628280-25-045049,10,,,
 0001628280-25-045049,11,,,
 0001628280-25-045049,12,,,
-0001628280-25-045049,13,,,
-0001628280-25-045049,29,,,
-0001628280-26-002982,0,,,
-0001628280-26-002982,3,,,
-0001628280-26-002982,5,,,
-0001628280-26-002982,10,,,
-0001628280-26-002982,12,,,
-0001628280-26-002982,13,,,
-0001628280-26-002982,14,,,
-0001628280-26-002982,15,,,
-0001628280-26-002982,16,,,
-0001628280-26-002982,22,,,
-0001628280-26-002982,30,,,
-0001628280-26-002982,32,,,
-0001628280-26-002982,33,,,
-0001628280-26-025365,0,,,
-0001628280-26-025365,2,,,
-0001628280-26-025365,3,,,
-0001628280-26-025365,4,,,
-0001628280-26-025365,5,,,
+0001628280-25-045049,13,4.0,none,"CEO quote praises consistent, high-quality performance and durable long-term value."
+0001628280-25-045049,29,4.0,maintained,"Reaffirms sales and EPS midpoint guidance, narrows EPS range, cites double-digit growth."
+0001628280-26-002982,0,3.0,none,Neutral headline announcing results and outlook.
+0001628280-26-002982,3,3.0,none,Neutral statement of projected organic sales growth range.
+0001628280-26-002982,5,3.0,none,Neutral dateline announcing quarterly results.
+0001628280-26-002982,10,3.0,none,Neutral restatement of projected organic sales growth range.
+0001628280-26-002982,12,4.0,none,Positive acquisition framing (leader in fast-growing market) with on-track closing expectation.
+0001628280-26-002982,13,4.0,none,Describes expanded leadership through two significant regulatory approvals.
+0001628280-26-002982,14,4.0,none,Reports FDA approval bringing first PFA offering to U.S. patients; factual but positive.
+0001628280-26-002982,15,4.0,none,"Reports CE Mark for new catheter, factual with a positive product milestone."
+0001628280-26-002982,16,5.0,none,"CEO cites margin expansion, double-digit EPS growth, and being well positioned for accelerating growth."
+0001628280-26-002982,22,2.0,none,"Acknowledges lower sales volumes and pricing actions, hedged with future volume hopes."
+0001628280-26-002982,30,4.0,none,Highlights double-digit growth across several business lines.
+0001628280-26-002982,32,3.0,none,Neutral restatement of projected organic sales growth range.
+0001628280-26-002982,33,3.0,none,Neutral projection of full-year and first-quarter EPS ranges without change language.
+0001628280-26-025365,0,3.0,none,Neutral headline noting guidance update for acquisition.
+0001628280-26-025365,2,4.0,none,Announces completed acquisition positioning company as leader in growing market.
+0001628280-26-025365,3,3.0,none,Neutral restatement of comparable sales growth projection with footnote.
+0001628280-26-025365,4,2.0,none,"Lower EPS range driven by $0.20 acquisition dilution, a headwind, though not labeled as lowered."
+0001628280-26-025365,5,3.0,none,Neutral dateline announcing first-quarter results.
 0001628280-26-025365,8,4.0,none,Completed acquisition described positively as establishing leadership and adding a high-growth vertical.
 0001628280-26-025365,9,4.0,none,"Projects a specific growth range without hedging, though it does not state a change."
 0001628280-26-025365,10,3.0,none,Neutral EPS projection with a factual note on acquisition dilution.
@@ -979,26 +979,26 @@ accession,para,llm_tone,guidance,reason
 0001467373-22-000199,3,3.0,none,EPS growth is offset by a Russia disposition charge; mixed but factual.
 0001467373-22-000199,5,4.0,raised,Raises revenue growth range but narrows EPS top end and notes FX headwind.
 0001467373-22-000199,9,3.0,none,Reports EPS growth and discloses the Russia charge neutrally.
-0001467373-22-000199,10,,,
-0001467373-22-000199,11,,,
-0001467373-22-000199,16,,,
-0001467373-22-000199,17,,,
-0001467373-22-000199,18,,,
-0001467373-22-000283,0,,,
-0001467373-22-000283,1,,,
-0001467373-22-000283,2,,,
-0001467373-22-000283,3,,,
-0001467373-22-000283,4,,,
-0001467373-22-000283,5,,,
-0001467373-22-000283,6,,,
-0001467373-22-000283,7,,,
-0001467373-22-000283,9,,,
-0001467373-22-000283,10,,,
-0001467373-22-000283,17,,,
-0001467373-22-000283,27,,,
-0001467373-22-000283,31,,,
-0001467373-22-000283,42,,,
-0001467373-22-000283,47,,,
+0001467373-22-000199,10,5.0,none,CEO calls results 'very strong' and cites share gains and record relevance.
+0001467373-22-000199,11,4.0,none,"Revenue up 22%, beating the adjusted guided range by about $160 million; factual and measured."
+0001467373-22-000199,16,4.0,none,EPS bridge lists only favorable drivers from lower share count and interest expense.
+0001467373-22-000199,17,2.0,none,Notes a $0.15 per-share hit from the Russia business disposition loss.
+0001467373-22-000199,18,2.0,none,Lists two EPS headwinds from a higher tax rate and non-controlling interest.
+0001467373-22-000283,0,5.0,none,Headline declares 'Very Strong' fourth-quarter and full-year results.
+0001467373-22-000283,1,4.0,none,"Quarterly revenue, margin and EPS all grew, reported in measured terms."
+0001467373-22-000283,2,5.0,none,"Full-year revenue described as a record, with margin expansion."
+0001467373-22-000283,3,4.0,none,EPS up 17% reported and 22% adjusted; solid growth stated plainly.
+0001467373-22-000283,4,5.0,none,Free cash flow described as a record $8.8 billion for the full year.
+0001467373-22-000283,5,5.0,none,"Record bookings, a 15% dividend increase and added buyback authority signal strength."
+0001467373-22-000283,6,4.0,none,Initial next-year outlook for growth and EPS; no change to prior guidance stated.
+0001467373-22-000283,7,3.0,none,Dateline and standard reporting statement with no tone signal.
+0001467373-22-000283,9,5.0,none,"Record revenue, bookings and free cash flow with growth rates reported positively."
+0001467373-22-000283,10,5.0,none,CEO cites 'exceptional performance' and records across all financial metrics.
+0001467373-22-000283,17,4.0,none,EPS bridge lists only favorable items from share count and tax rate.
+0001467373-22-000283,27,3.0,none,Neutral heading introducing geographic revenue table with no commentary.
+0001467373-22-000283,31,3.0,none,Neutral heading introducing industry revenue table with no commentary.
+0001467373-22-000283,42,4.0,none,EPS bridge lists only favorable items from other expense and share count.
+0001467373-22-000283,47,3.0,none,"Factual tax rate comparison, rising to 24.0%, with gains excluded; no clear tone."
 0001467373-22-000283,53,3.0,none,Neutral table introduction with no performance language.
 0001467373-22-000283,57,3.0,none,Neutral table introduction with no performance language.
 0001467373-22-000283,63,4.0,none,"Factual description of substantial shareholder returns, measured positive framing."
@@ -2959,26 +2959,26 @@ accession,para,llm_tone,guidance,reason
 0000004962-22-000053,43,3.0,none,Neutral definition of network volumes.
 0000004962-22-000053,44,3.0,none,Neutral definition of operating expenses.
 0000004962-22-000053,45,3.0,none,Neutral definition of reserve releases and builds.
-0000004962-23-000004,0,,,
-0000004962-23-000004,1,,,
-0000004962-23-000004,2,,,
-0000004962-23-000004,4,,,
-0000004962-23-000004,5,,,
-0000004962-23-000004,6,,,
-0000004962-23-000004,7,,,
-0000004962-23-000004,11,,,
-0000004962-23-000004,16,,,
-0000004962-23-000004,17,,,
-0000004962-23-000004,18,,,
-0000004962-23-000004,29,,,
-0000004962-23-000004,33,,,
-0000004962-23-000015,0,,,
-0000004962-23-000015,1,,,
-0000004962-23-000015,2,,,
-0000004962-23-000015,4,,,
-0000004962-23-000015,5,,,
-0000004962-23-000015,6,,,
-0000004962-23-000015,7,,,
+0000004962-23-000004,0,5.0,none,Headline touts delivering growth plan with strong 25% revenue growth and EPS.
+0000004962-23-000004,1,5.0,none,Record quarterly revenue and highest-ever card spending; strong positive language.
+0000004962-23-000004,2,4.0,none,Forward growth and EPS expectations stated positively; no change to guidance noted.
+0000004962-23-000004,4,5.0,none,CEO cites record revenue and results well above original guidance.
+0000004962-23-000004,5,5.0,none,CEO says strategy is working and business is stronger than pre-pandemic.
+0000004962-23-000004,6,5.0,none,"Record account acquisitions, high engagement, and strong credit metrics highlighted."
+0000004962-23-000004,7,4.0,none,"Confident expectations citing momentum, though restated guidance is not labeled as changed."
+0000004962-23-000004,11,3.0,none,Neutral factual disclosure of full-year effective tax rate and its drivers.
+0000004962-23-000004,16,3.0,none,Neutral factual disclosure of quarterly tax rate change from discrete items.
+0000004962-23-000004,17,4.0,none,"Dividend increase of 15% is a positive, measured capital return signal."
+0000004962-23-000004,18,3.0,none,Factual report that pretax income was flat year over year.
+0000004962-23-000004,29,3.0,none,Factual expense breakdown; higher costs partly offset by lower marketing.
+0000004962-23-000004,33,2.0,none,"Larger pretax loss versus prior year, driven by a lapped gain and investment losses."
+0000004962-23-000015,0,5.0,none,Headline reports record first-quarter revenue with 22% growth.
+0000004962-23-000015,1,4.0,maintained,Company reaffirms full-year revenue and EPS guidance; confident but brief.
+0000004962-23-000015,2,4.0,none,Reports first-quarter EPS and continued execution against growth plan.
+0000004962-23-000015,4,4.0,maintained,"Cites strong growth and high engagement, and reaffirms full-year guidance."
+0000004962-23-000015,5,5.0,none,"Record quarterly revenue, robust travel spending, and accelerating international growth."
+0000004962-23-000015,6,5.0,none,Record acquisitions across several products and strong Millennial and Gen Z growth.
+0000004962-23-000015,7,2.0,none,"Resilience noted, but hedged by macro headwinds and mixed external signals."
 0000004962-23-000015,8,4.0,none,"Confident about long-term aspirations, but measured and conditional on results"
 0000004962-23-000015,10,2.0,none,"Higher provisions, reserve build, and a prior-year benefit; offset by a strong-credit note"
 0000004962-23-000015,34,3.0,none,Neutral definitional description of operating expense categories
@@ -3379,26 +3379,26 @@ accession,para,llm_tone,guidance,reason
 0000014272-21-000223,27,3.0,none,Factual report of sBLA acceptance and PDUFA date.
 0000014272-21-000223,28,4.0,none,"FDA approval for adjuvant urothelial carcinoma, stated plainly and positively."
 0000014272-21-000223,29,3.0,none,Neutral announcement of EMA application validation.
-0000014272-21-000223,31,,,
-0000014272-21-000223,32,,,
-0000014272-21-000223,33,,,
-0000014272-21-000223,34,,,
-0000014272-21-000223,36,,,
-0000014272-21-000223,37,,,
-0000014272-21-000223,38,,,
-0000014272-21-000223,39,,,
-0000014272-21-000223,40,,,
-0000014272-21-000223,41,,,
-0000014272-22-000047,0,,,
-0000014272-22-000047,1,,,
-0000014272-22-000047,2,,,
-0000014272-22-000047,3,,,
-0000014272-22-000047,4,,,
-0000014272-22-000047,5,,,
-0000014272-22-000047,6,,,
-0000014272-22-000047,7,,,
-0000014272-22-000047,8,,,
-0000014272-22-000047,10,,,
+0000014272-21-000223,31,3.0,none,Neutral announcement of conference presentation with no evaluative language.
+0000014272-21-000223,32,4.0,none,"Reports durable long-term survival benefit, a positive clinical finding."
+0000014272-21-000223,33,4.0,none,"Describes a durable three-year survival benefit, positively framed."
+0000014272-21-000223,34,4.0,none,FDA acceptance with priority review is a positive regulatory milestone.
+0000014272-21-000223,36,4.0,none,CHMP positive recommendation for approval is a favorable regulatory step.
+0000014272-21-000223,37,4.0,none,"Reinforces long-term efficacy and safety, a positive but measured claim."
+0000014272-21-000223,38,4.0,none,"FDA accepted sBLA with priority review; positive, measured regulatory news."
+0000014272-21-000223,39,2.0,none,Missed primary and secondary endpoints; softened by continued evaluation in another trial.
+0000014272-21-000223,40,3.0,none,Neutral description of data presentation at a congress.
+0000014272-21-000223,41,4.0,none,"Positive, forward-looking talent collaboration announcement with measured wording."
+0000014272-22-000047,0,3.0,none,Plain headline stating that results were reported.
+0000014272-22-000047,1,3.0,none,Factual revenue figures stated without evaluative language.
+0000014272-22-000047,2,3.0,none,Purely numerical EPS reporting with no tone indicators.
+0000014272-22-000047,3,4.0,none,"Uses 'strong revenues' to describe key product lines, positive but measured."
+0000014272-22-000047,4,4.0,none,"Highlights significant milestones and a strong foundation, positive tone."
+0000014272-22-000047,5,4.0,none,"Large buyback authorization signals capital strength, stated plainly."
+0000014272-22-000047,6,3.0,none,Neutral notice that guidance is provided; no change described.
+0000014272-22-000047,7,5.0,maintained,Reaffirms long-term targets and cites strong sales and robust execution.
+0000014272-22-000047,8,5.0,none,"CEO uses 'proud,' 'confident,' and 'pivotal year' to express strong optimism."
+0000014272-22-000047,10,4.0,none,"Reports an 8% revenue increase, a positive result stated plainly."
 0000014272-22-000047,14,3.0,none,Factual expense change description with neutral drivers listed.
 0000014272-22-000047,15,3.0,none,Neutral non-GAAP expense comparison with no evaluative language.
 0000014272-22-000047,16,3.0,none,"Factual R&D decline explained by prior-year charges, no tone."
@@ -3919,46 +3919,46 @@ accession,para,llm_tone,guidance,reason
 0000014272-26-000002,47,2.0,none,Non-GAAP gross margin decreased on product mix shift
 0000014272-26-000002,52,3.0,none,Neutral tax rate disclosure explaining a one-time charge
 0000014272-26-000002,54,4.0,none,Partnership announcement to accelerate early lung cancer detection
-0000014272-26-000002,55,,,
-0000014272-26-000002,56,,,
-0000014272-26-000002,57,,,
-0000014272-26-000002,58,,,
-0000014272-26-000002,59,,,
-0000014272-26-000002,60,,,
-0000014272-26-000008,0,,,
-0000014272-26-000008,1,,,
-0000014272-26-000008,2,,,
-0000014272-26-000008,3,,,
-0000014272-26-000008,5,,,
-0000014272-26-000008,6,,,
-0000014272-26-000008,19,,,
-0000014272-26-000008,25,,,
-0000014272-26-000008,29,,,
-0000014272-26-000008,30,,,
-0000014272-26-000008,31,,,
-0000014272-26-000008,32,,,
-0000014272-26-000008,33,,,
-0000014272-26-000008,34,,,
-0000014272-26-000008,35,,,
-0000014272-26-000008,36,,,
-0000014272-26-000008,37,,,
-0000014272-26-000008,38,,,
-0000014272-26-000008,39,,,
-0000014272-26-000008,40,,,
-0000014272-26-000008,41,,,
-0000014272-26-000008,42,,,
-0000014272-26-000008,43,,,
-0000014272-26-000008,44,,,
-0000014272-26-000018,0,,,
-0000014272-26-000018,1,,,
-0000014272-26-000018,5,,,
-0000014272-26-000018,6,,,
-0000014272-26-000018,28,,,
-0000014272-26-000018,29,,,
-0000014272-26-000018,30,,,
-0000014272-26-000018,31,,,
-0000014272-26-000018,33,,,
-0000014272-26-000018,34,,,
+0000014272-26-000002,55,3.0,none,Factual description of an AI collaboration's goals with no clear tone.
+0000014272-26-000002,56,4.0,none,Dividend increase and long streak of raises convey steady confidence; not guidance.
+0000014272-26-000002,57,3.0,none,"Neutral announcement that guidance will be provided, with no figures given."
+0000014272-26-000002,58,3.0,none,Neutral revenue estimate noting Legacy decline offset by Growth Portfolio strength.
+0000014272-26-000002,59,3.0,none,Neutral footnote on non-GAAP definitions and exchange rate basis.
+0000014272-26-000002,60,4.0,none,"Expects Eliquis revenue growth; measured, positive outlook on one product."
+0000014272-26-000008,0,3.0,none,Neutral press release headline.
+0000014272-26-000008,1,4.0,none,"Upbeat framing of strong execution and milestones ahead, though somewhat promotional."
+0000014272-26-000008,2,4.0,none,"Revenue growth reported, though modest and largely FX-driven."
+0000014272-26-000008,3,4.0,none,"Growth Portfolio up 12%, a clearly positive but measured result."
+0000014272-26-000008,5,5.0,maintained,Reaffirms guidance and says results are trending toward the upper end of ranges.
+0000014272-26-000008,6,4.0,none,"CEO cites good start and sustained momentum, with measured optimism."
+0000014272-26-000008,19,3.0,none,Neutral technical footnote on non-GAAP acquired IPRD.
+0000014272-26-000008,25,2.0,none,Notes a royalty income expiry that reduces other income; mildly negative.
+0000014272-26-000008,29,4.0,none,Expanding cash-pay access via new channel; positive but factual.
+0000014272-26-000008,30,4.0,none,Positive Phase 3 data meeting primary endpoint with no new safety signals.
+0000014272-26-000008,31,4.0,none,Favorable Phase 4 data showing stability and no new safety signals.
+0000014272-26-000008,32,4.0,none,"Two regulatory approvals reported positively, stated factually."
+0000014272-26-000008,33,4.0,none,"Statistically significant positive interim Phase 3 results, described confidently."
+0000014272-26-000008,34,4.0,none,"FDA approval described as first-in-class for PsA, a positive milestone."
+0000014272-26-000008,35,4.0,none,"Positive Phase 3 topline results; measured, factual wording with significant endpoints met."
+0000014272-26-000008,36,4.0,none,"Positive Phase 2 topline; all primary and key secondary endpoints met, stated plainly."
+0000014272-26-000008,37,4.0,none,Regulatory acceptance and PDUFA date are positive milestones with measured language.
+0000014272-26-000008,38,4.0,none,Confident long-term aspirational goal of financial strength and industry-leading growth.
+0000014272-26-000008,39,3.0,none,Neutral transitional statement introducing strategic priorities.
+0000014272-26-000008,40,3.0,none,Neutral listing of an R&D strategic priority.
+0000014272-26-000008,41,4.0,none,Positive framing of execution and building momentum in the Growth Portfolio.
+0000014272-26-000008,42,3.0,none,Neutral statement of capital allocation priorities without strong emphasis.
+0000014272-26-000008,43,4.0,maintained,Reaffirmed guidance with results trending toward the upper end of ranges.
+0000014272-26-000008,44,3.0,none,Neutral technical note on foreign exchange rate methodology.
+0000014272-26-000018,0,5.0,raised,Headline announces raised full-year outlook alongside strong quarterly results.
+0000014272-26-000018,1,5.0,none,"Headline describes strong performance and momentum, clearly upbeat."
+0000014272-26-000018,5,5.0,raised,"Raises revenue and non-GAAP EPS guidance, a clearly positive outlook change."
+0000014272-26-000018,6,5.0,raised,"CEO cites strength, momentum, and raising full-year outlook with confident language."
+0000014272-26-000018,28,4.0,none,FDA accepted supplemental application with PDUFA date; factual and positive.
+0000014272-26-000018,29,4.0,none,FDA acceptance and PDUFA date for a second CELMoD; positive but measured.
+0000014272-26-000018,30,4.0,none,Positive interim Phase 3 results with statistically significant survival improvements.
+0000014272-26-000018,31,4.0,none,"Priority review accepted for sNDA; positive regulatory milestone, measured wording."
+0000014272-26-000018,33,5.0,none,Describes 'robust' anti-tumor activity and high response rates across subgroups.
+0000014272-26-000018,34,5.0,none,"Highlights 52% risk reduction and significant PFS improvement, strongly positive."
 0000014272-26-000018,35,4.0,none,Regulatory approval based on positive pivotal trials; measured factual language
 0000014272-26-000018,41,4.0,none,Describes transactions that strengthen pipeline and capabilities; positive but brief
 0000014272-26-000018,42,4.0,none,Expanded AI collaboration; hedged 'potential' language but optimistic overall
@@ -6819,26 +6819,26 @@ accession,para,llm_tone,guidance,reason
 0000032604-24-000035,2,4.0,maintained,'Another strong quarter' with expectations met; confidence to execute the plan.
 0000032604-24-000035,3,4.0,none,Confident framing of portfolio simplification and value creation for shareholders.
 0000032604-24-000035,9,3.0,none,Factual accounting discussion of discontinued operations and a sale loss.
-0000032604-24-000035,10,,,
-0000950103-24-015969,0,,,
-0000950103-24-015969,1,,,
-0000950103-24-015969,2,,,
-0000950103-24-015969,3,,,
-0000950103-24-015969,4,,,
-0000032604-25-000011,0,,,
-0000032604-25-000011,1,,,
-0000032604-25-000011,2,,,
-0000032604-25-000011,3,,,
-0000032604-25-000011,4,,,
-0000032604-25-000011,9,,,
-0000032604-25-000061,0,,,
-0000032604-25-000061,2,,,
-0000032604-25-000061,3,,,
-0000032604-25-000061,4,,,
-0000032604-25-000075,0,,,
-0000032604-25-000075,2,,,
-0000032604-25-000075,3,,,
-0000032604-25-000075,4,,,
+0000032604-24-000035,10,3.0,none,Factual description of completed and pending transaction proceeds and expected gain
+0000950103-24-015969,0,3.0,none,Neutral headline announcing results and initial outlook
+0000950103-24-015969,1,4.0,none,"Factual results release, but a dividend increase is a positive signal"
+0000950103-24-015969,2,5.0,none,Calls the year outstanding and expresses confidence in continued momentum
+0000950103-24-015969,3,5.0,none,Emphasizes significant progress and says leadership is energized about value creation
+0000950103-24-015969,4,3.0,none,Neutral explanation of guidance framework assumptions and caveats
+0000032604-25-000011,0,3.0,none,Neutral headline for quarterly results and outlook update
+0000032604-25-000011,1,3.0,none,"Factual report of quarter results, outlook update, and dividend declaration"
+0000032604-25-000011,2,5.0,none,Cites exceeding expectations and record margins with strong cash flow
+0000032604-25-000011,3,4.0,maintained,"Reiterates guidance, citing resilient demand and proven execution, with measured language"
+0000032604-25-000011,4,3.0,none,Neutral guidance framework description with transaction and buyback assumptions
+0000032604-25-000011,9,3.0,none,Neutral footnote clarifying guidance ownership assumption
+0000032604-25-000061,0,3.0,none,Neutral headline for quarterly results and outlook update
+0000032604-25-000061,2,5.0,none,"Strong underlying orders, record margins, and exceeding expectations; confident outlook update"
+0000032604-25-000061,3,5.0,none,Pleased and excited language about portfolio completion and excellent performance
+0000032604-25-000061,4,4.0,raised,"Sales, adjusted EPS, and cash flow guidance raised; GAAP EPS lowered and transaction headwinds noted"
+0000032604-25-000075,0,3.0,none,Neutral headline for quarterly results and outlook update
+0000032604-25-000075,2,5.0,none,"Describes solid results, strong growth, and sustained momentum with resilient business model"
+0000032604-25-000075,3,5.0,none,"Highlights pivotal steps, breakthrough innovations, and accelerated digital adoption"
+0000032604-25-000075,4,4.0,raised,"Adjusted EPS and cash flow guidance increased; measured, factual language"
 0000032604-25-000075,6,3.0,none,Neutral footnote clarifying the underlying orders definition.
 0000032604-25-000094,0,3.0,none,Table header with no evaluative language.
 0000032604-26-000006,0,3.0,none,Neutral headline; 'updates' does not indicate direction.
@@ -7359,26 +7359,26 @@ accession,para,llm_tone,guidance,reason
 0001048911-25-000042,4,4.0,none,"Operating results improved on strength and cost reduction, despite a one-time tax charge."
 0001048911-25-000042,5,4.0,none,"Segment results improved on yields and savings, with headwinds noted."
 0001048911-25-000042,6,2.0,none,Freight results decreased on lower revenue and higher wage and staffing costs.
-0001048911-25-000042,7,,,
-0001048911-25-000042,8,,,
-0001048911-25-000042,9,,,
-0001048911-25-000042,10,,,
-0001048911-25-000042,11,,,
-0001048911-25-000042,12,,,
-0001048911-25-000042,13,,,
-0001048911-25-000042,15,,,
-0001048911-25-000042,16,,,
-0001048911-25-000042,17,,,
-0001048911-25-000042,18,,,
-0001048911-25-000042,19,,,
-0001048911-25-000042,22,,,
-0001048911-25-000076,0,,,
-0001048911-25-000076,1,,,
-0001048911-25-000076,2,,,
-0001048911-25-000076,5,,,
-0001048911-25-000076,6,,,
-0001048911-25-000076,7,,,
-0001048911-25-000076,13,,,
+0001048911-25-000042,7,4.0,none,Completed $0.5B buybacks with a stated EPS benefit; factual and mildly positive.
+0001048911-25-000042,8,3.0,none,Neutral statement of expected future buybacks and remaining authorization.
+0001048911-25-000042,9,3.0,none,Simple factual statement of cash balance.
+0001048911-25-000042,10,4.0,none,Spin-off described as advancing on schedule in a tax-efficient manner.
+0001048911-25-000042,11,3.0,none,Procedural update on SEC filing and IRS ruling request.
+0001048911-25-000042,12,3.0,none,Neutral announcement of an average 5.9% rate increase.
+0001048911-25-000042,13,2.0,none,Unable to forecast MTM adjustments; warns they could materially affect results.
+0001048911-25-000042,15,3.0,none,Neutral listing of EPS forecast ranges with exclusions.
+0001048911-25-000042,16,3.0,none,Neutral statement of approximately 25% effective tax rate.
+0001048911-25-000042,17,3.0,lowered,Pension contribution forecast cut from $600M to $400M; neutrally stated.
+0001048911-25-000042,18,4.0,maintained,Explicitly reaffirms the fiscal year forecast.
+0001048911-25-000042,19,4.0,none,Restates $1B transformation savings target with confident framing.
+0001048911-25-000042,22,4.0,none,"Measured, confident executive quote emphasizing value creation and discipline."
+0001048911-25-000076,0,5.0,raised,Headline announces raised full-year revenue and earnings outlook.
+0001048911-25-000076,1,4.0,none,Confident on-track language for the planned spin-off.
+0001048911-25-000076,2,3.0,none,Neutral dateline and introduction to reported results.
+0001048911-25-000076,5,5.0,none,CEO calls the quarter outstanding and expresses strong pride.
+0001048911-25-000076,6,3.0,none,"Segment improved, but offset by several headwinds; mixed and balanced."
+0001048911-25-000076,7,2.0,none,Freight segment results declined with lower shipments and one-time costs.
+0001048911-25-000076,13,4.0,raised,Announces revised forecasts; consistent with the raised outlook headline.
 0001048911-25-000076,22,5.0,none,"Strong quarter and 'momentum', but outlook only 'revised' with no direction stated."
 0001048911-26-000010,3,4.0,none,Operating income improved on yields and savings; factual with a positive lean.
 0001048911-26-000010,4,5.0,none,'Another quarter of strong results' and enthusiastic leadership language.
@@ -8379,26 +8379,26 @@ accession,para,llm_tone,guidance,reason
 0000354950-25-000238,0,3.0,none,Headline only; factual announcement title.
 0000354950-25-000238,1,3.0,none,Factual sales figures; comparable sales only slightly positive.
 0000354950-25-000238,4,1.0,none,Explicitly says results missed expectations and cites consumer and housing pressure.
-0000354950-25-000238,5,,,
-0000354950-25-000238,6,,,
-0000354950-25-000238,7,,,
-0000354950-26-000026,0,,,
-0000354950-26-000026,2,,,
-0000354950-26-000026,5,,,
-0000354950-26-000026,10,,,
-0000354950-26-000026,11,,,
-0000354950-26-000026,12,,,
-0000354950-26-000026,13,,,
-0000354950-26-000026,14,,,
-0000354950-26-000026,15,,,
-0000354950-26-000026,19,,,
-0000354950-26-000101,0,,,
-0000354950-26-000101,1,,,
-0000354950-26-000101,4,,,
-0000354950-26-000145,0,,,
-0000354950-26-000145,4,,,
-0000354950-26-000145,5,,,
-0000354950-26-000145,6,,,
+0000354950-25-000238,5,2.0,lowered,"Guidance updated amid storm-related shortfall, consumer uncertainty, and housing pressure."
+0000354950-25-000238,6,3.0,none,Factual statement of expected acquisition contribution to sales.
+0000354950-25-000238,7,3.0,none,Neutral restatement of comparable sales expectation for the period.
+0000354950-26-000026,0,3.0,none,Neutral headline announcing fourth quarter and full-year results.
+0000354950-26-000026,2,2.0,none,"Sales declined 3.8%, though the decline is attributed to the 53rd week."
+0000354950-26-000026,5,2.0,none,"Adjusted EPS fell from $3.13 to $2.72, with calendar effect explained."
+0000354950-26-000026,10,3.0,none,"Mixed: results in line and demand stable, but notes consumer pressure."
+0000354950-26-000026,11,4.0,none,Dividend increase signals confidence in capital returns and cash flow.
+0000354950-26-000026,12,3.0,none,Routine dividend payment logistics with consecutive payment history.
+0000354950-26-000026,13,3.0,none,Neutral introduction to the guidance list.
+0000354950-26-000026,14,3.0,none,"Neutral guidance range for total sales growth, no change stated."
+0000354950-26-000026,15,3.0,none,"Neutral guidance range for comparable sales, no change stated."
+0000354950-26-000026,19,3.0,none,"Neutral EPS guidance range, flat to modest growth."
+0000354950-26-000101,0,3.0,none,Neutral headline announcing first quarter results.
+0000354950-26-000101,1,4.0,none,Sales and comparable sales both rose; reported factually with measured language.
+0000354950-26-000101,4,3.0,none,"Results in line with expectations, but notes uncertainty and affordability pressure."
+0000354950-26-000145,0,3.0,none,Neutral headline announcing second quarter results.
+0000354950-26-000145,4,4.0,none,Results exceeded expectations with broad-based demand; measured positive tone.
+0000354950-26-000145,5,5.0,none,Enthusiastic praise of 'exceptional' execution and results as a 'testament'.
+0000354950-26-000145,6,3.0,maintained,Reaffirms guidance while noting unplanned cost pressures offset by tariff refunds.
 0000354950-26-000184,0,3.0,none,Neutral headline announcing results with no tone language.
 0000354950-26-000184,4,4.0,none,"Results exceeded expectations, with measured praise for execution and market share gains."
 0000354950-26-000184,5,4.0,none,"Positive, thankful tone about team passion and success, without numeric claims."
@@ -9779,26 +9779,26 @@ accession,para,llm_tone,guidance,reason
 0000200406-23-000094,23,4.0,none,Long-term efficacy endpoints maintained through three years
 0000200406-23-000094,24,3.0,none,Neutral notice of research highlights at a congress
 0000200406-23-000094,25,5.0,none,"'Landmark' phase 3 win with statistically significant, meaningful benefit"
-0000200406-23-000094,26,,,
-0000200406-23-000094,27,,,
-0000200406-23-000094,28,,,
-0000200406-23-000094,29,,,
-0000200406-23-000094,30,,,
-0000200406-23-000094,31,,,
-0000200406-23-000094,32,,,
-0000200406-23-000094,37,,,
-0000200406-24-000004,0,,,
-0000200406-24-000004,1,,,
-0000200406-24-000004,2,,,
-0000200406-24-000004,9,,,
-0000200406-24-000004,12,,,
-0000200406-24-000004,13,,,
-0000200406-24-000004,15,,,
-0000200406-24-000004,16,,,
-0000200406-24-000004,18,,,
-0000200406-24-000004,19,,,
-0000200406-24-000004,20,,,
-0000200406-24-000004,21,,,
+0000200406-23-000094,26,4.0,none,"Positive trial result with statistical significance, but measured clinical language."
+0000200406-23-000094,27,4.0,none,"Reports durable progression-free survival, a favorable but measured clinical finding."
+0000200406-23-000094,28,3.0,none,Neutral announcement of a conference presentation plan.
+0000200406-23-000094,29,3.0,none,Neutral product launch announcement with no evaluative language.
+0000200406-23-000094,30,3.0,none,Factual corporate update on exchange offer results and separation.
+0000200406-23-000094,31,3.0,none,Says guidance was updated after separation but does not state the direction.
+0000200406-23-000094,32,3.0,none,Neutral rebranding announcement with no performance commentary.
+0000200406-23-000094,37,3.0,none,Footnotes with definitions and share count explanation; purely factual.
+0000200406-24-000004,0,4.0,none,"Mostly solid sales and EPS growth, though full-year reported EPS declined on a charge."
+0000200406-24-000004,1,4.0,maintained,"Reconfirms guidance with growth at the midpoint; steady, positive tone."
+0000200406-24-000004,2,4.0,none,"CEO states strength and confidence in the year ahead, measured in wording."
+0000200406-24-000004,9,4.0,none,"Growth drivers listed, partly offset by declines; net positive with balanced framing."
+0000200406-24-000004,12,4.0,none,"Regulatory full approval is a positive milestone, stated plainly."
+0000200406-24-000004,13,4.0,none,"Regulatory approval in a major market is a positive, factual milestone."
+0000200406-24-000004,15,3.0,none,Routine submission announcement with no evaluative language.
+0000200406-24-000004,16,4.0,none,"Breakthrough therapy designation is a positive regulatory signal, stated neutrally."
+0000200406-24-000004,18,3.0,none,Routine regulatory submission announcement.
+0000200406-24-000004,19,5.0,none,Uses strong superlatives like 'preeminent leadership' with enthusiastic framing.
+0000200406-24-000004,20,4.0,none,"Reports clinically meaningful improvements in patient-reported outcomes, positive but measured."
+0000200406-24-000004,21,4.0,none,"Proof-of-mechanism data supporting progression to combination study; positive, measured."
 0000200406-24-000004,22,4.0,none,Positive device data touting improved quality of life and reduced utilization
 0000200406-24-000004,23,5.0,none,Strong Phase 3 results with 77% response rate and early improvement
 0000200406-24-000004,25,4.0,none,Product launch framed as clinically proven to stop bleeding
@@ -10599,26 +10599,26 @@ accession,para,llm_tone,guidance,reason
 0000021344-25-000024,11,4.0,none,Upbeat innovation narrative with strong volume growth and share gains.
 0000021344-25-000024,17,4.0,none,Reports 2% volume growth led by three key markets.
 0000021344-25-000024,22,3.0,none,"Mixed: price/mix up 5%, but concentrate sales lag from fewer days."
-0000021344-25-000024,31,,,
-0000021344-25-000024,40,,,
-0000021344-25-000024,41,,,
-0000021344-25-000024,45,,,
-0000021344-25-000024,48,,,
-0000021344-25-000054,0,,,
-0000021344-25-000054,5,,,
-0000021344-25-000054,6,,,
-0000021344-25-000054,11,,,
-0000021344-25-000054,12,,,
-0000021344-25-000054,18,,,
-0001628280-25-045577,4,,,
-0001628280-25-045577,10,,,
-0001628280-25-045577,11,,,
-0001628280-25-045577,17,,,
-0001628280-25-045577,38,,,
-0001628280-25-045577,39,,,
-0001628280-25-045577,60,,,
-0001628280-26-006642,0,,,
-0001628280-26-006642,1,,,
+0000021344-25-000024,31,3.0,none,"Factual share report; gains and declines offset, no clear lean"
+0000021344-25-000024,40,3.0,none,"Factual share report; gains and declines offset, no clear lean"
+0000021344-25-000024,41,2.0,none,"Notable 17% volume decline, though attributed to refranchising"
+0000021344-25-000024,45,3.0,none,Neutral statement that full-year guidance is being provided
+0000021344-25-000024,48,2.0,none,"Flags trade-related cost risks, though calls impact manageable"
+0000021344-25-000054,0,3.0,none,Neutral headline; does not state direction of guidance update
+0000021344-25-000054,5,4.0,none,"Confident quote ('on course', 'confident in our trajectory'); guidance direction unstated"
+0000021344-25-000054,6,3.0,none,"Mixed figures: organic growth strong, but reported revenue and concentrate sales modest"
+0000021344-25-000054,11,4.0,none,"Upbeat campaign results, double-digit growth and reinvigorated brands"
+0000021344-25-000054,12,4.0,none,Positive RGM results: transaction growth and favorable mix benefits
+0000021344-25-000054,18,2.0,none,"Volume decline of 1%, partly offset by growth in several markets"
+0001628280-25-045577,4,3.0,maintained,Calls environment challenging but reaffirms confidence in delivering guidance
+0001628280-25-045577,10,4.0,none,Confident refranchising and acquisition progress described positively
+0001628280-25-045577,11,4.0,none,"Positive portfolio momentum, share gains and strong consumer interest"
+0001628280-25-045577,17,4.0,none,Volume growth of 1% led by several key markets
+0001628280-25-045577,38,4.0,none,Reports value share gains in key markets
+0001628280-25-045577,39,4.0,none,"Volume growth of 2%, partly offset by refranchising impact"
+0001628280-25-045577,60,3.0,none,Neutral timing statement on when full-year guidance will be given
+0001628280-26-006642,0,3.0,none,Neutral headline announcing fourth quarter and full-year results
+0001628280-26-006642,1,3.0,none,"Neutral volume headline: quarter up 1%, full year flat"
 0001628280-26-006642,2,3.0,none,Factual headline stating modest 2% net revenue growth for both periods.
 0001628280-26-006642,3,4.0,none,Organic revenue growth of 5% for both periods reads as solid.
 0001628280-26-006642,4,3.0,none,Quarterly operating income decline offset by strong full-year growth; mixed.
@@ -11239,26 +11239,26 @@ accession,para,llm_tone,guidance,reason
 0000059478-25-000129,3,4.0,none,Positive Phase 3 result presented as the first of several successful trials.
 0000059478-25-000129,7,5.0,none,"CEO quote uses enthusiastic language like 'solid,' 'exciting,' and 'continued to deliver.'"
 0000059478-25-000129,13,3.0,none,Neutral footnote defining Key Products; no tone conveyed.
-0000059478-25-000129,18,,,
-0000059478-25-000129,21,,,
-0000059478-25-000129,28,,,
-0000059478-25-000129,29,,,
-0000059478-25-000129,30,,,
-0000059478-25-000129,31,,,
-0000059478-25-000129,32,,,
-0000059478-25-000129,33,,,
-0000059478-25-000129,34,,,
-0000059478-25-000129,35,,,
-0000059478-25-000129,37,,,
-0000059478-25-000129,38,,,
-0000059478-25-000129,40,,,
-0000059478-25-000129,41,,,
-0000059478-25-000129,42,,,
-0000059478-25-000129,43,,,
-0000059478-25-000129,46,,,
-0000059478-25-000129,47,,,
-0000059478-25-000129,48,,,
-0000059478-25-000202,1,,,
+0000059478-25-000129,18,3.0,none,Factual tax rate comparison explaining a non-deductible IPR&D charge.
+0000059478-25-000129,21,3.0,none,Factual non-GAAP tax rate comparison with no evaluative language.
+0000059478-25-000129,28,4.0,none,Positive regulatory milestone: CHMP recommendation followed by EU approval.
+0000059478-25-000129,29,4.0,none,Statistically significant Phase 3 results and a successful trial are positive.
+0000059478-25-000129,30,4.0,none,"Near-94% Lp(a) reduction is a strong, positive clinical result."
+0000059478-25-000129,31,4.0,none,"High hair regrowth rates in a Phase 3 study, positively framed."
+0000059478-25-000129,32,4.0,none,"Half of patients achieved completely clear skin at three years, a favorable outcome."
+0000059478-25-000129,33,4.0,none,"Most patients reached sustained remission at two years, a positive finding."
+0000059478-25-000129,34,4.0,none,Confident multi-year U.S. manufacturing investment commitment exceeding $50 billion.
+0000059478-25-000129,35,3.0,none,Neutral product and pricing-access announcement without evaluative language.
+0000059478-25-000129,37,2.0,lowered,"Guidance updated to absorb Q1 acquired IPR&D charges, implying a reduction."
+0000059478-25-000129,38,3.0,maintained,"Revenue guidance reaffirmed with a plain range, neutral wording."
+0000059478-25-000129,40,2.0,lowered,"Other expense now expected higher due to investment losses, a negative change."
+0000059478-25-000129,41,2.0,lowered,Higher estimated tax rate from non-deductible charge reduces earnings outlook.
+0000059478-25-000129,42,2.0,lowered,EPS guidance explicitly decreased on both bases due to charges and losses.
+0000059478-25-000129,43,3.0,none,Neutral definition of performance margin.
+0000059478-25-000129,46,3.0,none,Neutral footnote describing IPR&D charges included in guidance.
+0000059478-25-000129,47,2.0,none,Hedged caveat citing tariff uncertainty and possible policy shifts.
+0000059478-25-000129,48,3.0,none,Neutral definition of performance margin repeated.
+0000059478-25-000202,1,5.0,raised,"Headline announces second-quarter results and a guidance raise, clearly positive."
 0000059478-25-000202,3,5.0,raised,"Revenue and EPS guidance raised at the midpoint, a clear sign of confidence."
 0000059478-25-000202,4,4.0,none,"Lists several positive pipeline results in measured, factual terms."
 0000059478-25-000202,6,3.0,none,Simply states completed acquisitions without evaluative language.
@@ -11879,26 +11879,26 @@ accession,para,llm_tone,guidance,reason
 0001628280-26-066780,11,2.0,none,"Cash flows declined, though attributed to customer receipt timing."
 0001628280-26-066780,13,1.0,none,Warns of negative future impact without F-35 contract funding.
 0001628280-26-066780,14,4.0,none,"13% sales growth from F-35 and C-130, partly offset by F-16 declines."
-0001628280-26-066780,19,,,
-0001628280-26-066780,22,,,
-0000060667-21-000020,0,,,
-0000060667-21-000020,1,,,
-0000060667-21-000020,2,,,
-0000060667-21-000020,3,,,
-0000060667-21-000020,4,,,
-0000060667-21-000020,5,,,
-0000060667-21-000020,6,,,
-0000060667-21-000020,7,,,
-0000060667-21-000020,8,,,
-0000060667-21-000020,9,,,
-0000060667-21-000020,10,,,
-0000060667-21-000020,11,,,
-0000060667-21-000020,12,,,
-0000060667-21-000064,1,,,
-0000060667-21-000064,2,,,
-0000060667-21-000064,6,,,
-0000060667-21-000064,7,,,
-0000060667-21-000064,8,,,
+0001628280-26-066780,19,3.0,none,"Factual operating profit change, offset by one-time adjustments; no clear tone."
+0001628280-26-066780,22,3.0,none,Factual tax rate comparison with neutral explanation of drivers.
+0000060667-21-000020,0,3.0,none,Neutral headline stating the report's subject.
+0000060667-21-000020,1,3.0,none,Neutral EPS headline figures without evaluative language.
+0000060667-21-000020,2,3.0,none,Neutral fiscal-year EPS headline figures.
+0000060667-21-000020,3,4.0,none,"Net earnings and adjusted EPS up strongly, stated in measured terms."
+0000060667-21-000020,4,4.0,none,"Sales and comparable sales growth reported positively, without enthusiasm."
+0000060667-21-000020,5,3.0,none,Factual description of COVID-related spending and support.
+0000060667-21-000020,6,5.0,none,"CEO quote highlights strong execution, broad growth, and pleasure with progress."
+0000060667-21-000020,7,3.0,none,Factual reporting of share repurchases and dividends.
+0000060667-21-000020,8,4.0,none,Reassuring description of cash and undrawn credit facilities.
+0000060667-21-000020,9,3.0,none,Footnote defining a non-GAAP measure; no tone.
+0000060667-21-000020,10,3.0,none,Factual store count and square footage description.
+0000060667-21-000020,11,4.0,maintained,"Very strong results and reiterated outlook, though scenarios assume market contraction."
+0000060667-21-000020,12,3.0,none,Standard boilerplate company description.
+0000060667-21-000064,1,4.0,none,"Headline shows strong comparable sales growth, stated plainly."
+0000060667-21-000064,2,4.0,none,"Two-year comparable sales growth headline, strong but neutral in wording."
+0000060667-21-000064,6,4.0,none,"Record bonus payout and full store participation, positively framed."
+0000060667-21-000064,7,5.0,none,CEO calls performance outstanding and expresses confidence in continued gains.
+0000060667-21-000064,8,3.0,none,Factual capital return details with routine disciplined-allocation language.
 0000060667-21-000064,11,5.0,none,"Very strong results, tracking ahead of plan, and confidence in delivering the full year."
 0000060667-21-000145,1,2.0,none,"Headline reporting comparable sales declines, a negative result stated without elaboration."
 0000060667-21-000145,6,4.0,none,Positive facts: all stores earned the bonus and the payout exceeds target.
@@ -12899,26 +12899,26 @@ accession,para,llm_tone,guidance,reason
 0001613103-25-000078,54,3.0,none,Neutral statement that FY guidance was issued; no change indicated.
 0001613103-25-000078,56,3.0,none,"Measured EPS growth outlook, with tariff impacts flagged as a potential factor."
 0001613103-25-000078,57,2.0,none,"Guidance range hinges on tariff scenarios, with explicit downside risk to EPS."
-0001613103-25-000078,58,,,
-0001613103-25-000141,0,,,
-0001613103-25-000141,4,,,
-0001613103-25-000141,5,,,
-0001613103-25-000141,6,,,
-0001613103-25-000141,7,,,
-0001613103-25-000141,8,,,
-0001613103-25-000141,18,,,
-0001613103-25-000141,20,,,
-0001613103-25-000141,21,,,
-0001628280-25-052771,0,,,
-0001628280-25-052771,1,,,
-0001628280-25-052771,5,,,
-0001628280-25-052771,6,,,
-0001628280-25-052771,8,,,
-0001628280-25-052771,9,,,
-0001628280-25-052771,10,,,
-0001628280-25-052771,11,,,
-0001628280-25-052771,12,,,
-0001628280-25-052771,15,,,
+0001613103-25-000078,58,5.0,none,"CFO cites high confidence, excitement, and energized outlook on durable growth."
+0001613103-25-000141,0,4.0,none,Factual report of an 11-quarter streak of mid-single digit growth.
+0001613103-25-000141,4,4.0,raised,Raises EPS guidance while reiterating revenue guidance; positive headline.
+0001613103-25-000141,5,5.0,none,"Cardiac Ablation revenue up nearly 50%, with 72% US growth."
+0001613103-25-000141,6,3.0,none,Neutral regulatory update on proposed coverage determination and expected timing.
+0001613103-25-000141,7,4.0,none,"Positive regulatory milestone stated plainly, without strong adjectives."
+0001613103-25-000141,8,4.0,none,CEO says confident and well positioned to accelerate growth; measured language.
+0001613103-25-000141,18,4.0,raised,Revenue guidance reiterated and EPS guidance raised; positive but brief.
+0001613103-25-000141,20,4.0,raised,Underlying and reported EPS guidance raised on lower tariff impact; quantified.
+0001613103-25-000141,21,4.0,raised,CFO raises full-year EPS guidance and says confidence continues to increase.
+0001628280-25-052771,0,5.0,none,Headline calls results strong and growth drivers accelerating momentum.
+0001628280-25-052771,1,5.0,raised,71% Cardiac Ablation growth plus raised revenue and EPS guidance.
+0001628280-25-052771,5,4.0,raised,Raised guidance stated with specific figures; factual and positive.
+0001628280-25-052771,6,5.0,none,Strongest Cardiovascular growth in over a decade is clearly enthusiastic.
+0001628280-25-052771,8,4.0,none,"Broad favorable coverage decisions and payer policies; positive, measured wording."
+0001628280-25-052771,9,4.0,none,FDA approval announced as a positive milestone with market size context.
+0001628280-25-052771,10,4.0,none,Study met endpoints and new pivotal study started; positive progress.
+0001628280-25-052771,11,4.0,none,FDA clearance and new Type 2 approval; positive regulatory progress.
+0001628280-25-052771,12,5.0,none,"CEO cites strong quarter, beats, robust markets, and even greater acceleration ahead."
+0001628280-25-052771,15,3.0,none,"Neutral, truncated disclosure of divestiture revenue figures with no tone."
 0001628280-25-052771,23,5.0,raised,Announces raised revenue growth and EPS guidance outright.
 0001628280-25-052771,24,5.0,raised,Organic revenue growth guidance raised from about 5.0% to 5.5%.
 0001628280-25-052771,25,4.0,raised,"EPS guidance raised, but tariff impact is noted and the low end is unchanged."
@@ -12959,26 +12959,26 @@ accession,para,llm_tone,guidance,reason
 0001628280-26-040034,40,4.0,none,CFO says results beat expectations and enters the year with momentum.
 0001628280-26-059697,0,4.0,raised,Headline highlights broad-based performance and a raised fiscal guidance.
 0001628280-26-059697,1,4.0,none,Cites strength across franchises supporting long-term growth trajectory.
-0001628280-26-059697,5,,,
-0001628280-26-059697,6,,,
-0001628280-26-059697,7,,,
-0001628280-26-059697,8,,,
-0001628280-26-059697,9,,,
-0001628280-26-059697,10,,,
-0001628280-26-059697,11,,,
-0001628280-26-059697,12,,,
-0001628280-26-059697,13,,,
-0001628280-26-059697,14,,,
-0001628280-26-059697,18,,,
-0001628280-26-059697,20,,,
-0001628280-26-059697,21,,,
-0001628280-26-059697,27,,,
-0001628280-26-059697,28,,,
-0001628280-26-075604,0,,,
-0001628280-26-075604,1,,,
-0001628280-26-075604,5,,,
-0001628280-26-075604,6,,,
-0001628280-26-075604,7,,,
+0001628280-26-059697,5,5.0,raised,"Raises organic growth and EPS guidance, a clearly positive outlook change."
+0001628280-26-059697,6,5.0,none,Strong 18.9% organic growth with very high growth in ablation solutions.
+0001628280-26-059697,7,4.0,none,"Announces expanded regulatory indication, a positive product milestone with measured wording."
+0001628280-26-059697,8,4.0,none,Strategic investment announcement with neutral-positive framing and no caveats.
+0001628280-26-059697,9,4.0,none,Solid 9.3% growth with several growth drivers cited in plain terms.
+0001628280-26-059697,10,5.0,none,Describes 'strong performance' with double-digit growth across key areas.
+0001628280-26-059697,11,4.0,none,"Partnership announcement framed positively, with no hedging."
+0001628280-26-059697,12,4.0,none,FDA clearance reported as a product milestone in neutral-positive terms.
+0001628280-26-059697,13,3.0,none,Plain factual statement that acquisitions were completed.
+0001628280-26-059697,14,5.0,none,CEO quote expresses strong confidence in performance and future opportunities.
+0001628280-26-059697,18,3.0,none,Factual listing of revenue contributions from recent acquisitions.
+0001628280-26-059697,20,2.0,none,"Notes that an extra week flattered growth, a mild caveat on reported results."
+0001628280-26-059697,21,4.0,none,"Reports revenue growth across all cardiovascular segments in measured, factual terms."
+0001628280-26-059697,27,4.0,raised,"States the raised organic growth and EPS guidance in measured, factual language."
+0001628280-26-059697,28,5.0,raised,CFO cites results 'ahead of expectations' and raised guidance with confident framing.
+0001628280-26-075604,0,4.0,none,"Headline citing consistent execution across the portfolio, positively framed."
+0001628280-26-075604,1,5.0,none,'Strong performance' and 'sustained long-term growth' express clear confidence.
+0001628280-26-075604,5,4.0,none,"Completed separation described as a major milestone, stated without hedging."
+0001628280-26-075604,6,4.0,maintained,"Reiterates guidance despite separation, signaling steadiness, though tone is measured."
+0001628280-26-075604,7,4.0,none,"Completed pivotal trial enrollment, a positive clinical development milestone."
 0001628280-26-075604,8,3.0,none,Factual announcement of a proposed acquisition with no evaluative language.
 0001628280-26-075604,9,4.0,none,"Regulatory code approvals presented positively, with plain factual wording."
 0001628280-26-075604,10,4.0,none,FDA clearances announced as positive milestones in measured terms.
@@ -13499,26 +13499,26 @@ accession,para,llm_tone,guidance,reason
 0001104659-25-008863,15,3.0,none,"Neutral table line label, no tone content."
 0001104659-25-008863,16,3.0,none,Neutral explanation of non-GAAP adjustments.
 0001104659-25-008863,28,3.0,none,Neutral factual note on territorial rights reversion.
-0001104659-25-008863,32,,,
-0001104659-25-008863,37,,,
-0001104659-25-008863,39,,,
-0001104659-25-008863,41,,,
-0001104659-25-008863,43,,,
-0001104659-25-008863,45,,,
-0001104659-25-008863,46,,,
-0001104659-25-008863,47,,,
-0001104659-25-008863,48,,,
-0001104659-25-038301,4,,,
-0001104659-25-038301,5,,,
-0001104659-25-038301,6,,,
-0001104659-25-038301,7,,,
-0001104659-25-038301,8,,,
-0001104659-25-038301,9,,,
-0001104659-25-038301,11,,,
-0001104659-25-038301,16,,,
-0001104659-25-038301,17,,,
-0001104659-25-038301,19,,,
-0001104659-25-038301,20,,,
+0001104659-25-008863,32,2.0,none,"Decline from hedging and lower third-party manufacturing revenue, only partly offset by licensing and royalties."
+0001104659-25-008863,37,3.0,none,Factual statement that marketing rights reverted; no evaluative language.
+0001104659-25-008863,39,4.0,none,"Solid 7% reported and 10% constant-currency growth with a 'successful launch,' offset by listed declines."
+0001104659-25-008863,41,3.0,none,"Section header only, no tone."
+0001104659-25-008863,43,4.0,none,"Margins expanded on mix and FX, though higher costs are noted."
+0001104659-25-008863,45,3.0,none,Neutral description of large R&D decline driven by lower charges.
+0001104659-25-008863,46,3.0,none,Mixed quarter with losses offset by a full-year swing to income; neutral wording.
+0001104659-25-008863,47,3.0,none,Purely technical tax-rate explanation with no evaluative language.
+0001104659-25-008863,48,4.0,none,"GAAP EPS swings to positive, credited to 'operational strength' in measured terms."
+0001104659-25-038301,4,3.0,none,Trial title only.
+0001104659-25-038301,5,3.0,none,Trial title only.
+0001104659-25-038301,6,3.0,none,Neutral announcement of a license deal with an expected closing date.
+0001104659-25-038301,7,3.0,maintained,Plainly reaffirms the existing sales outlook range.
+0001104659-25-038301,8,2.0,lowered,EPS outlook revised down for a one-time charge; a negative headwind.
+0001104659-25-038301,9,2.0,none,"Tariff costs of about $200M are absorbed into the outlook, framed as a cost headwind."
+0001104659-25-038301,11,5.0,none,"CEO quote touts 'strong progress' with enthusiastic, focused language."
+0001104659-25-038301,16,2.0,none,"Vaccine, virology and immunology declines outweigh growth elsewhere; leans negative."
+0001104659-25-038301,17,4.0,none,Broad 'increased uptake' and 'strong global demand' with only timing as a drag.
+0001104659-25-038301,19,3.0,none,Higher U.S. pricing balanced against generic and competitive pressure; neutral.
+0001104659-25-038301,20,2.0,none,"PROQUAD decline from stockpile borrowing, only partly offset by M-M-R II gains."
 0001104659-25-038301,21,2.0,none,Flat results; U.S. gains offset by international generic competition
 0001104659-25-038301,24,2.0,none,"Decline attributed to lower demand in Asia Pacific, especially Japan"
 0001104659-25-038301,26,4.0,none,Growth from livestock demand and an acquisition contribution
@@ -13739,26 +13739,26 @@ accession,para,llm_tone,guidance,reason
 0000062709-23-000033,5,4.0,none,CEO describes a strong start with growth and margin expansion.
 0000062709-23-000033,6,4.0,none,"Cites momentum and being well positioned, without formal outlook change."
 0000062709-23-000033,13,2.0,none,Flat underlying revenue is reported without any positive framing.
-0000062709-23-000033,15,,,
-0000062709-23-000033,16,,,
-0000062709-23-000072,6,,,
-0000062709-23-000072,7,,,
-0000062709-23-000072,9,,,
-0000062709-23-000072,13,,,
-0000062709-23-000072,16,,,
-0000062709-23-000072,17,,,
-0000062709-23-000072,18,,,
-0000062709-23-000093,6,,,
-0000062709-23-000093,7,,,
-0000062709-23-000093,18,,,
-0000062709-23-000093,19,,,
-0000062709-24-000005,1,,,
-0000062709-24-000005,2,,,
-0000062709-24-000005,3,,,
-0000062709-24-000005,4,,,
-0000062709-24-000005,7,,,
-0000062709-24-000005,8,,,
-0000062709-24-000005,13,,,
+0000062709-23-000033,15,3.0,none,Factual description of a debt issuance with no evaluative language.
+0000062709-23-000033,16,3.0,none,Neutral factual report of a merger and acquisition completion.
+0000062709-23-000072,6,5.0,none,"'Excellent quarter,' 'outstanding' tone with momentum and strength language."
+0000062709-23-000072,7,5.0,none,'Proud' and 'terrific execution' express strong enthusiasm about performance.
+0000062709-23-000072,9,4.0,none,"Solid growth in revenue and operating income, stated measuredly."
+0000062709-23-000072,13,4.0,none,"Positive segment growth of 11% underlying, reported plainly."
+0000062709-23-000072,16,4.0,none,"Good quarterly growth, though six-month growth is more modest."
+0000062709-23-000072,17,3.0,none,Neutral reporting of share repurchase activity.
+0000062709-23-000072,18,4.0,none,"A 20% dividend increase signals confidence, stated in measured terms."
+0000062709-23-000093,6,5.0,none,'Outstanding' results with double-digit growth and enthusiastic framing.
+0000062709-23-000093,7,4.0,maintained,Confident 'on track for another terrific year' reaffirms the outlook.
+0000062709-23-000093,18,3.0,none,Factual description of a senior notes issuance.
+0000062709-23-000093,19,3.0,none,Neutral announcement of an acquisition with no evaluative tone.
+0000062709-24-000005,1,3.0,none,Neutral section header announcing results.
+0000062709-24-000005,2,4.0,none,Headline shows healthy full-year revenue growth stated plainly.
+0000062709-24-000005,3,4.0,none,Strong operating income growth presented in a factual headline.
+0000062709-24-000005,4,4.0,none,Adjusted EPS growth of 17% reported without hedging.
+0000062709-24-000005,7,5.0,none,'Strong finish' and 'outstanding year' with enthusiastic margin and growth highlights.
+0000062709-24-000005,8,4.0,none,"'Well positioned' conveys confidence in the coming year, measured in tone."
+0000062709-24-000005,13,4.0,none,"Strong reported growth of 48%, tempered by 9% underlying growth."
 0000062709-24-000005,17,3.0,none,Factual disclosure of share repurchase amounts and totals.
 0000062709-24-000005,18,3.0,none,Routine factual note on repayment of matured senior notes.
 0000062709-24-000005,19,4.0,none,Completed acquisition described as leading broker; positive but factual.
@@ -15179,26 +15179,26 @@ accession,para,llm_tone,guidance,reason
 0001552781-23-000242,4,2.0,none,Reports a 34% income decline driven by the incident charge.
 0001552781-23-000242,5,3.0,none,"Adjusted income up 1%, stated factually without evaluative language."
 0001552781-23-000242,6,2.0,none,States a 30% EPS decline year over year without offering context or reassurance.
-0001552781-23-000242,7,,,
-0001552781-23-000329,1,,,
-0001552781-23-000329,3,,,
-0001552781-23-000329,4,,,
-0001552781-23-000413,2,,,
-0001552781-24-000021,0,,,
-0001552781-24-000021,3,,,
-0001552781-24-000021,9,,,
-0001552781-24-000021,10,,,
-0001552781-24-000021,11,,,
-0001552781-24-000021,12,,,
-0001552781-24-000021,14,,,
-0001193125-24-090246,0,,,
-0001193125-24-090246,1,,,
-0001193125-24-090246,2,,,
-0001193125-24-090246,3,,,
-0001193125-24-090246,4,,,
-0001193125-24-090246,5,,,
-0001193125-24-090246,6,,,
-0001193125-24-090246,7,,,
+0001552781-23-000242,7,4.0,none,"Adjusted EPS up 13% is a positive result, though it excludes a charge."
+0001552781-23-000329,1,2.0,none,"Discloses a $416M charge and excludes possible insurance recoveries, a cautious note."
+0001552781-23-000329,3,4.0,none,Management says it delivered on commitments and is well positioned for the future.
+0001552781-23-000329,4,2.0,none,"Railway operating revenues fell 8%, a negative result."
+0001552781-23-000413,2,4.0,none,Confident language about a bright future and laying the foundation for growth.
+0001552781-24-000021,0,3.0,none,Neutral headline announcing fourth quarter and full-year results.
+0001552781-24-000021,3,4.0,none,Calls the year challenging but says the company is confident and sees growth ahead.
+0001552781-24-000021,9,2.0,none,"Full-year railway operating revenues down 5%, a negative result."
+0001552781-24-000021,10,2.0,none,"Operating expenses up 17% including a large incident charge, a negative result."
+0001552781-24-000021,11,2.0,none,"Adjusted expenses up 3%, attributed to pressures including congestion."
+0001552781-24-000021,12,2.0,none,"Income from railway operations down 41% year-over-year, a negative result."
+0001552781-24-000021,14,2.0,none,"Diluted EPS down 42% including the charge, a negative result."
+0001193125-24-090246,0,3.0,none,Neutral announcement of preliminary first quarter results.
+0001193125-24-090246,1,4.0,maintained,"Reaffirms full-year margin improvement guidance, with measured confidence."
+0001193125-24-090246,2,3.0,none,Factual progress update on margin gap actions with no clear tone.
+0001193125-24-090246,3,3.0,none,"Neutral factual statement about a $600M agreement, though truncated."
+0001193125-24-090246,4,3.0,none,Neutral dateline and announcement of preliminary results.
+0001193125-24-090246,5,4.0,maintained,"Results in line with guidance, encouraged, and reaffirms full-year improvement target."
+0001193125-24-090246,6,4.0,none,Acknowledges work remaining but expresses urgency and confidence in targets.
+0001193125-24-090246,7,2.0,none,Large charges cut EPS by $2.26 and raised the operating ratio sharply.
 0001193125-24-090246,8,2.0,none,"Revenue down 4% with multiple RPU headwinds, though Merchandise records are noted"
 0001193125-24-090246,9,3.0,none,Neutral announcement of operational initiatives and reporting changes
 0001193125-24-090246,10,4.0,none,Describes tangible early results and improving network speed
@@ -16279,26 +16279,26 @@ accession,para,llm_tone,guidance,reason
 0000077476-24-000010,21,3.0,none,Segment heading only
 0000077476-24-000010,22,4.0,none,"Profit improvement from impairment relief, pricing, and productivity; volume softer"
 0000077476-24-000010,24,2.0,none,Recall product returns and sales cessation weigh on net revenue
-0000077476-24-000010,28,,,
-0000077476-24-000010,29,,,
-0000077476-24-000010,30,,,
-0000077476-24-000010,31,,,
-0000077476-24-000010,32,,,
-0000077476-24-000010,33,,,
-0000077476-24-000010,34,,,
-0000077476-24-000010,35,,,
-0000077476-24-000010,36,,,
-0000077476-24-000010,37,,,
-0000077476-24-000010,38,,,
-0000077476-24-000010,40,,,
-0000077476-24-000010,41,,,
-0000077476-24-000010,46,,,
-0000077476-24-000019,0,,,
-0000077476-24-000019,2,,,
-0000077476-24-000019,3,,,
-0000077476-24-000019,10,,,
-0000077476-24-000043,0,,,
-0000077476-24-000043,2,,,
+0000077476-24-000010,28,3.0,none,Neutral explanation of fiscal calendar and 53-week year.
+0000077476-24-000010,29,3.0,none,Neutral lead-in to a list of operating drivers.
+0000077476-24-000010,30,4.0,none,"Operating profit up 10%, pricing and productivity offset by commodity costs."
+0000077476-24-000010,31,2.0,none,Operating profit down 19% from recall charges and cost pressures.
+0000077476-24-000010,32,2.0,none,"Says recall will continue to negatively affect volume, revenue and profit."
+0000077476-24-000010,33,2.0,none,"Profit down 52%, mostly lapping prior gain plus impairments and commodity headwinds."
+0000077476-24-000010,34,4.0,none,"Operating profit up 38% on pricing, productivity and favorable FX, with some offsets."
+0000077476-24-000010,35,3.0,none,"Improvement from lapping charges, but offset by large commodity and FX headwinds."
+0000077476-24-000010,36,3.0,none,"Profit up 21% mainly from lapping impairments, against a 70-point commodity hit."
+0000077476-24-000010,37,3.0,none,Section heading only.
+0000077476-24-000010,38,4.0,none,"Operating profit up 33%, driven by lower impairments and pricing despite some costs."
+0000077476-24-000010,40,4.0,none,Bullet states a positive organic revenue growth target.
+0000077476-24-000010,41,4.0,none,Bullet states a positive core constant currency EPS growth target.
+0000077476-24-000010,46,5.0,none,"Confident dividend increase of 7%, extending a 52-year streak."
+0000077476-24-000019,0,3.0,maintained,Headline reporting Q1 results and affirming full-year guidance.
+0000077476-24-000019,2,4.0,none,"Says business performed well and grew, while acknowledging recalls and tough comparison."
+0000077476-24-000019,3,4.0,maintained,Confident tone; continues to expect at least 4% and 8% growth targets.
+0000077476-24-000019,10,3.0,maintained,Neutral statement that the company continues to expect prior guidance.
+0000077476-24-000043,0,3.0,none,"Headline says guidance updated, but direction of change is not stated."
+0000077476-24-000043,2,4.0,none,"Strong margin and double-digit EPS growth, tempered by recalls and subdued categories."
 0000077476-24-000043,3,2.0,lowered,Organic revenue guidance cut from at least 4% to approximately 4%; EPS confidence stated.
 0000077476-24-000043,14,2.0,lowered,Bullet restates lowered organic revenue guidance from at least 4%.
 0000077476-24-000054,2,2.0,none,"Resilience claimed, but cites subdued trends, recalls, and geopolitical disruptions."
@@ -16499,26 +16499,26 @@ accession,para,llm_tone,guidance,reason
 0000078003-21-000003,99,3.0,none,Factual notice of completed acquisition
 0000078003-21-000003,100,3.0,none,Factual notice of completed acquisition
 0000078003-21-000003,101,3.0,none,Neutral definitions of reported financial terms
-0000078003-21-000003,102,,,
-0000078003-21-000003,103,,,
-0000078003-21-000003,104,,,
-0000078003-21-000003,105,,,
-0000078003-21-000003,106,,,
-0000078003-21-000003,107,,,
-0000078003-21-000003,108,,,
-0000078003-21-000003,109,,,
-0000078003-21-000003,110,,,
-0000078003-21-000003,111,,,
-0000078003-21-000003,112,,,
-0000078003-21-000003,113,,,
-0000078003-21-000062,0,,,
-0000078003-21-000062,2,,,
-0000078003-21-000062,3,,,
-0000078003-21-000062,4,,,
-0000078003-21-000062,5,,,
-0000078003-21-000062,6,,,
-0000078003-21-000062,7,,,
-0000078003-21-000062,8,,,
+0000078003-21-000003,102,3.0,none,"Neutral lead-in to guidance assumptions, no tone signal."
+0000078003-21-000003,103,3.0,none,Neutral statement of what guidance excludes.
+0000078003-21-000003,104,3.0,none,Neutral description of joint venture earnings treatment.
+0000078003-21-000003,105,2.0,none,Flags a $1.0B negative revenue hit from generic competition.
+0000078003-21-000003,106,4.0,none,Describes a favorable FX impact on revenues and EPS.
+0000078003-21-000003,107,3.0,none,Neutral share count assumption.
+0000078003-21-000003,108,3.0,none,Neutral description of a pension accounting benefit.
+0000078003-21-000003,109,3.0,none,Neutral methodology note on success rates.
+0000078003-21-000003,110,3.0,none,Neutral explanation of fiscal year-end differences.
+0000078003-21-000003,111,3.0,none,Neutral definition of operational variances.
+0000078003-21-000003,112,2.0,none,Cautions that uncertain items could materially affect GAAP results.
+0000078003-21-000003,113,3.0,none,Regulatory disclaimer on emergency use authorization.
+0000078003-21-000062,0,4.0,none,"Strong 42% growth headline, though core growth is more modest."
+0000078003-21-000062,2,5.0,raised,Explicitly raises full-year revenue and EPS guidance.
+0000078003-21-000062,3,4.0,raised,"Updated, higher BNT162b2 revenue expectations lift the outlook."
+0000078003-21-000062,4,5.0,raised,Raises ex-BNT revenue guidance citing strong business performance.
+0000078003-21-000062,5,4.0,none,Reports new supply contracts and ongoing negotiations positively.
+0000078003-21-000062,6,4.0,none,Dividend maintained with reassurance it will not be reduced.
+0000078003-21-000062,7,4.0,raised,"Reports results and raised guidance, offset by R&D investments."
+0000078003-21-000062,8,3.0,none,Neutral notice of published earnings materials.
 0000078003-21-000062,9,5.0,none,"CEO is 'extremely proud' citing strong results, 8% growth, and multiple milestones."
 0000078003-21-000062,10,5.0,none,CFO is 'very happy' and 'remain[s] confident'; dividend maintenance is not guidance.
 0000078003-21-000062,17,5.0,raised,"Company is raising multiple guidance ranges, reflecting strong performance outlook."
@@ -16579,26 +16579,26 @@ accession,para,llm_tone,guidance,reason
 0000078003-21-000062,103,3.0,none,Describes accounting policy change and its benefit; no outlook change stated.
 0000078003-21-000062,104,3.0,none,Neutral section header introducing business development footnote.
 0000078003-21-000062,105,3.0,none,Neutral factual description of spin-off and collaboration termination.
-0000078003-21-000062,110,,,
-0000078003-21-000090,1,,,
-0000078003-21-000090,5,,,
-0000078003-21-000090,8,,,
-0000078003-21-000090,9,,,
-0000078003-21-000090,10,,,
-0000078003-21-000090,17,,,
-0000078003-21-000090,20,,,
-0000078003-21-000090,22,,,
-0000078003-21-000090,26,,,
-0000078003-21-000090,29,,,
-0000078003-21-000090,32,,,
-0000078003-21-000090,36,,,
-0000078003-21-000090,37,,,
-0000078003-21-000090,40,,,
-0000078003-21-000090,42,,,
-0000078003-21-000090,43,,,
-0000078003-21-000090,44,,,
-0000078003-21-000090,45,,,
-0000078003-21-000090,49,,,
+0000078003-21-000062,110,3.0,none,"Factual statistic about an external demographic trend, no clear management tone."
+0000078003-21-000090,1,4.0,none,Reports 10% operational growth building on prior strength; positive but measured.
+0000078003-21-000090,5,5.0,raised,Headline raises revenue and EPS guidance with positive efficacy news.
+0000078003-21-000090,8,5.0,none,CEO calls the quarter remarkable and says he is highly confident.
+0000078003-21-000090,9,5.0,raised,CFO cites underlying strength and raising guidance for a second consecutive quarter.
+0000078003-21-000090,10,3.0,none,Neutral transitional sentence introducing the results summary.
+0000078003-21-000090,17,4.0,raised,Raises guidance on higher expected revenues; tax rate increase is noted neutrally.
+0000078003-21-000090,20,3.0,none,"Section header only, no tone expressed."
+0000078003-21-000090,22,3.0,none,"Factual description of dose assumptions, with a neutral caveat that guidance may change."
+0000078003-21-000090,26,4.0,none,"Reports a dividend increase, a modest positive capital-return signal."
+0000078003-21-000090,29,3.0,none,"Section header only, no tone expressed."
+0000078003-21-000090,32,3.0,none,Plain factual reporting of a revenue figure.
+0000078003-21-000090,36,4.0,none,"Strong 35% and 24% growth, partly offset by birth rate and vaccination pool headwinds."
+0000078003-21-000090,37,4.0,none,21% operational growth with accelerating demand and signs of recovery.
+0000078003-21-000090,40,4.0,none,"17% growth to $2.3B, with a partial offset from lower sterile injectable sales."
+0000078003-21-000090,42,2.0,none,"15% U.S. decline, pricing pressure, and an FDA safety review weigh on tone."
+0000078003-21-000090,43,2.0,none,"Down 7% in the U.S., though framed with strong market leadership."
+0000078003-21-000090,44,2.0,none,19% operational decline attributed to continued biosimilar competition.
+0000078003-21-000090,45,2.0,none,"35% decline explained by a tough prior-year comparison, but still a notable drop."
+0000078003-21-000090,49,3.0,none,"8% expense increase explained by normalizing activity, with offsetting savings noted neutrally."
 0000078003-21-000090,50,3.0,none,"Factual cost breakdown noting increases and offsets, with no clear sentiment."
 0000078003-21-000090,51,2.0,none,"Other income declined, driven by higher legal charges and lower collaboration income."
 0000078003-21-000090,52,2.0,none,"Effective tax rate rose due to unfavorable jurisdictional mix, a negative change."
@@ -17139,26 +17139,26 @@ accession,para,llm_tone,guidance,reason
 0000078003-23-000085,78,4.0,none,Collaboration to expand access to testing; constructive and forward-looking.
 0000078003-23-000085,79,2.0,none,"Tornado damage and supply disruption, partly offset by reassurance on production areas."
 0000078003-23-000085,80,4.0,none,New manufacturing reservation agreement and plans for more; constructive outlook.
-0000078003-23-000085,89,,,
-0000078003-23-000111,1,,,
-0000078003-23-000111,2,,,
-0000078003-23-000111,3,,,
-0000078003-23-000111,5,,,
-0000078003-23-000111,6,,,
-0000078003-23-000111,9,,,
-0000078003-23-000111,10,,,
-0000078003-23-000111,11,,,
-0000078003-23-000111,12,,,
-0000078003-23-000111,21,,,
-0000078003-23-000111,22,,,
-0000078003-23-000111,28,,,
-0000078003-23-000111,31,,,
-0000078003-23-000111,33,,,
-0000078003-23-000111,38,,,
-0000078003-23-000111,41,,,
-0000078003-23-000111,42,,,
-0000078003-23-000111,43,,,
-0000078003-23-000111,45,,,
+0000078003-23-000085,89,2.0,none,"Describes short-term headwinds and expected impacts, including storm damage to a facility."
+0000078003-23-000111,1,4.0,none,"Reports 10% operational growth in non-COVID products, a positive result stated plainly."
+0000078003-23-000111,2,1.0,none,"Reports a diluted loss per share, significantly hurt by large non-cash write-offs."
+0000078003-23-000111,3,3.0,maintained,"Reaffirms prior full-year guidance in neutral, factual terms without new optimism."
+0000078003-23-000111,5,5.0,none,Describes successful launches and strong non-COVID growth in enthusiastic language.
+0000078003-23-000111,6,4.0,none,"Announces a cost program with substantial savings, framed confidently and positively."
+0000078003-23-000111,9,5.0,none,"CEO says he is encouraged, cites strong performance and multiple milestones."
+0000078003-23-000111,10,4.0,none,"Reports acquisition progress and unconditional antitrust clearance, positively framed."
+0000078003-23-000111,11,4.0,none,"Notes removed uncertainty and looks forward to positive momentum, though some caveats remain."
+0000078003-23-000111,12,5.0,none,"CFO is extremely pleased, says the company is squarely on track for targets."
+0000078003-23-000111,21,3.0,maintained,"Formally states guidance is reaffirmed and notes one-time items, in neutral terms."
+0000078003-23-000111,22,2.0,none,"Lists large non-cash revenue reversal and charge as one-time items, a negative tone."
+0000078003-23-000111,28,2.0,none,"Notes guidance now relies on uncertain commercial transitions, signaling hedged uncertainty."
+0000078003-23-000111,31,3.0,none,"Updates mixed guidance components, some up and some down, with neutral explanations."
+0000078003-23-000111,33,3.0,none,"Section header only, with no tone expressed."
+0000078003-23-000111,38,4.0,none,"Reports Abrysvo contributing $375 million after approvals, a positive but factual statement."
+0000078003-23-000111,41,4.0,none,"Prevnar family up 15% on strong demand, partly offset by competitive share loss."
+0000078003-23-000111,42,2.0,none,"Cost of sales rose sharply because of a large non-cash charge, a negative factual tone."
+0000078003-23-000111,43,3.0,none,"SI&A decreased 3% with mixed drivers, described in neutral, factual language."
+0000078003-23-000111,45,3.0,none,"Acquired IPR&D fell 87% due to a non-recurring payment, stated neutrally."
 0000078003-23-000111,46,3.0,none,"Factual driver breakdown of other income, with both gains and offsetting losses listed."
 0000078003-23-000111,47,3.0,none,Neutral explanation of a tax benefit on a pre-tax loss.
 0000078003-23-000111,49,4.0,none,"Announces an FDA interchangeable biosimilar designation, presented positively but plainly."
@@ -17179,26 +17179,26 @@ accession,para,llm_tone,guidance,reason
 0000078003-23-000111,64,4.0,none,FDA approval supported by favorable Phase 3 safety and efficacy data.
 0000078003-23-000111,66,4.0,none,Positive topline Phase 1/2 results with robust immune responses; pivotal trial next.
 0000078003-23-000111,67,3.0,none,"Primary endpoints met, but heavy caveats on B-strain and influenza A-dominant cases."
-0000078003-23-000111,68,,,
-0000078003-23-000111,69,,,
-0000078003-23-000111,70,,,
-0000078003-23-000111,78,,,
-0000078003-24-000017,0,,,
-0000078003-24-000017,1,,,
-0000078003-24-000017,3,,,
-0000078003-24-000017,4,,,
-0000078003-24-000017,7,,,
-0000078003-24-000017,9,,,
-0000078003-24-000017,11,,,
-0000078003-24-000017,12,,,
-0000078003-24-000017,13,,,
-0000078003-24-000017,14,,,
-0000078003-24-000017,15,,,
-0000078003-24-000017,21,,,
-0000078003-24-000017,25,,,
-0000078003-24-000017,26,,,
-0000078003-24-000017,27,,,
-0000078003-24-000017,28,,,
+0000078003-23-000111,68,4.0,none,"Positive pediatric trial data, well-tolerated, no safety concerns; measured wording."
+0000078003-23-000111,69,3.0,none,Factual description of a cost program with savings and one-time costs; no clear tone.
+0000078003-23-000111,70,2.0,none,Tornado recovery with phased restart; supply disruption expected until mid-year.
+0000078003-23-000111,78,2.0,none,Non-cash revenue reversal of $4.2B from returned Paxlovid courses; a negative item stated plainly.
+0000078003-24-000017,0,4.0,maintained,Headline reaffirms guidance and emphasizes completed acquisitions and launches for future growth.
+0000078003-24-000017,1,2.0,none,Reports a 41% operational revenue decline driven by expected COVID product drops.
+0000078003-24-000017,3,2.0,none,"EPS down sharply year-over-year (93% reported, 72% adjusted), significantly hit by one-time events."
+0000078003-24-000017,4,2.0,none,Fourth-quarter revenue down 42% operationally from expected COVID product declines.
+0000078003-24-000017,7,4.0,none,States the company is on track for savings target; positive but measured.
+0000078003-24-000017,9,3.0,maintained,Neutral announcement of results and reaffirmed guidance.
+0000078003-24-000017,11,5.0,none,CEO is encouraged by strong non-COVID performance and a record nine FDA approvals.
+0000078003-24-000017,12,4.0,none,Confident language on Seagen and potential to transform outcomes; forward-looking but measured.
+0000078003-24-000017,13,4.0,none,Says the company enters the year on a solid foundation and expects growth.
+0000078003-24-000017,14,4.0,none,CFO is pleased with 8% non-COVID growth and on track for cost savings; measured optimism.
+0000078003-24-000017,15,3.0,none,Neutral transitional sentence introducing summary tables.
+0000078003-24-000017,21,3.0,none,Factual disclosure of business development investment.
+0000078003-24-000017,25,3.0,none,Neutral statement of full-year revenue range and its components.
+0000078003-24-000017,26,3.0,none,Neutral growth ranges with methodology explanation for royalty reclassification.
+0000078003-24-000017,27,3.0,none,Neutral expense ranges with factual description of anticipated decline.
+0000078003-24-000017,28,3.0,none,Neutral EPS range lead-in with no tone signal.
 0000078003-24-000017,29,4.0,none,"Expects 8-10% operational revenue growth, a measured positive outlook with exclusions noted."
 0000078003-24-000017,30,3.0,none,Anticipated margin improvement is offset by an unspecified partial headwind; balanced.
 0000078003-24-000017,31,2.0,none,Discloses a $0.40 dilutive acquisition impact tied to financing costs.
@@ -17219,26 +17219,26 @@ accession,para,llm_tone,guidance,reason
 0000078003-24-000017,54,3.0,none,Neutral regulatory update on a pending EMA review with expected timing.
 0000078003-24-000017,55,4.0,none,FDA approval of a combination offering a first alternative to chemotherapy; positive milestone.
 0000078003-24-000017,56,4.0,none,Positive CHMP opinion on Prevnar 20 with EC approval expected soon.
-0000078003-24-000017,57,,,
-0000078003-24-000017,58,,,
-0000078003-24-000017,59,,,
-0000078003-24-000017,60,,,
-0000078003-24-000017,62,,,
-0000078003-24-000017,63,,,
-0000078003-24-000017,64,,,
-0000078003-24-000017,65,,,
-0000078003-24-000017,66,,,
-0000078003-24-000017,67,,,
-0000078003-24-000017,68,,,
-0000078003-24-000017,69,,,
-0000078003-24-000017,74,,,
-0000078003-24-000017,75,,,
-0000078003-24-000017,76,,,
-0000078003-24-000103,0,,,
-0000078003-24-000103,1,,,
-0000078003-24-000103,4,,,
-0000078003-24-000103,6,,,
-0000078003-24-000103,7,,,
+0000078003-24-000017,57,4.0,none,EC approval with 'first and only' positioning; positive but measured
+0000078003-24-000017,58,4.0,none,FDA accepted sBLA with Priority Review; forward-looking and positive
+0000078003-24-000017,59,4.0,none,Positive CHMP opinion; expected final decision noted neutrally
+0000078003-24-000017,60,4.0,none,FDA approval described as first and only; confident but measured
+0000078003-24-000017,62,2.0,none,High discontinuation and adverse event rates; future path uncertain
+0000078003-24-000017,63,3.0,none,Factual report of BLA acceptance and regulatory timelines
+0000078003-24-000017,64,4.0,none,"Met endpoint with statistically significant, clinically meaningful effect; well tolerated"
+0000078003-24-000017,65,4.0,none,Describes encouraging clinical activity in heavily pretreated patients
+0000078003-24-000017,66,3.0,none,Neutral update on completed trial recruitment and timeline
+0000078003-24-000017,67,4.0,none,"Completed acquisition; touts industry-leading portfolio, otherwise factual"
+0000078003-24-000017,68,3.0,none,Neutral description of organizational restructuring
+0000078003-24-000017,69,3.0,none,Neutral listing of new division leaders and roles
+0000078003-24-000017,74,2.0,none,Heading flags significant one-time negative impacts to EPS
+0000078003-24-000017,75,2.0,none,Large non-cash write-offs and revenue reversal hurt full-year EPS
+0000078003-24-000017,76,2.0,none,Fourth-quarter loss driven by significant Paxlovid revenue reversal
+0000078003-24-000103,0,4.0,none,Headline calls results solid with continued growth of key products
+0000078003-24-000103,1,2.0,none,Highlights expected Comirnaty and Paxlovid declines and 19% revenue drop
+0000078003-24-000103,4,3.0,none,Factual note of a small favorable EPS adjustment
+0000078003-24-000103,6,4.0,raised,Reaffirms revenue guidance and raises Adjusted EPS guidance
+0000078003-24-000103,7,4.0,raised,Raises Adjusted EPS guidance while maintaining other guidance components
 0000078003-24-000103,9,5.0,none,"Describes strong performance, robust growth, and successful Paxlovid transition"
 0000078003-24-000103,10,4.0,none,Says encouraged by well-executed quarter and intent to build momentum
 0000078003-24-000103,11,5.0,none,Very pleased with 11% growth; on track for savings goal
@@ -17839,26 +17839,26 @@ accession,para,llm_tone,guidance,reason
 0000080424-26-000093,0,2.0,none,"Q4 organic sales flat and diluted EPS down 15 percent, weak results."
 0000080424-26-000093,1,3.0,none,"Full-year summary with modest gains in sales, organic, and EPS."
 0000080424-26-000093,2,3.0,none,Neutral dateline announcing results with no tone-bearing content.
-0000080424-26-000093,3,,,
-0000080424-26-000093,6,,,
-0000080424-26-000093,8,,,
-0000080424-26-000093,9,,,
-0000080424-26-000093,10,,,
-0000080424-26-000093,14,,,
-0000080424-26-000093,15,,,
-0000080424-26-000093,17,,,
-0000080424-26-000093,18,,,
-0000080424-26-000093,19,,,
-0000080424-26-000093,20,,,
-0000080424-26-000093,22,,,
-0000080424-26-000093,23,,,
-0000080424-26-000093,24,,,
-0000080424-26-000093,25,,,
-0000080424-26-000093,27,,,
-0000080424-26-000093,28,,,
-0000080424-26-000250,0,,,
-0000080424-26-000250,4,,,
-0000080424-26-000250,5,,,
+0000080424-26-000093,3,4.0,none,"Confident CEO language about plans and momentum, tempered by acknowledged volatility."
+0000080424-26-000093,6,3.0,none,Factual EPS figures; small gains offset by margin and SG&A pressure.
+0000080424-26-000093,8,4.0,none,Highlights large shareholder returns and a long dividend-growth streak.
+0000080424-26-000093,9,3.0,none,Neutral quarterly sales report; modest growth with organic sales flat.
+0000080424-26-000093,10,2.0,none,EPS down fifteen percent and core declines; weak results stated plainly.
+0000080424-26-000093,14,4.0,none,"Broad organic growth in Beauty, with only Skin Care flat."
+0000080424-26-000093,15,2.0,none,Flat sales with a volume decline and unfavorable mix.
+0000080424-26-000093,17,3.0,none,Flat segment; Fabric Care growth offset by Home Care decline.
+0000080424-26-000093,18,2.0,none,"Segment sales down two percent, with a mid-single-digit Family Care drop."
+0000080424-26-000093,19,3.0,none,"Reported margin down, core margin flat; factual bridge of offsetting items."
+0000080424-26-000093,20,2.0,none,"SG&A ratio rose on reinvestment spending, partly offset by productivity."
+0000080424-26-000093,22,3.0,none,Factual description of restructuring plan costs and timing.
+0000080424-26-000093,23,3.0,none,"Initial sales guidance stated neutrally, with a noted discontinuation headwind."
+0000080424-26-000093,24,3.0,none,Initial EPS guidance given factually with restructuring charges noted.
+0000080424-26-000093,25,2.0,none,Lists several sizable headwinds dragging on core EPS growth.
+0000080424-26-000093,27,3.0,none,"Routine tax rate statement, in line with prior year."
+0000080424-26-000093,28,3.0,none,"Routine capital spending range, stated neutrally."
+0000080424-26-000250,0,3.0,maintained,Headline: sales guidance updated for acquisition; other guidance maintained.
+0000080424-26-000250,4,4.0,maintained,"Strong start and confidence, tempered by acknowledged geopolitical challenges."
+0000080424-26-000250,5,4.0,none,"Solid Q1 sales and organic growth, both up four percent."
 0000080424-26-000250,7,4.0,none,"Broad organic sales growth across segments, though trade investments partly offset gains."
 0000080424-26-000250,8,4.0,none,Organic sales up five percent from pricing and mix; straightforward positive reporting.
 0000080424-26-000250,13,2.0,none,"Gross margin fell 160 bps, driven by commodity costs and reinvestments."
@@ -18779,26 +18779,26 @@ accession,para,llm_tone,guidance,reason
 0000745732-26-000003,11,4.0,none,"Record sales and higher EPS, though net income was flat"
 0000745732-26-000003,12,3.0,none,Factual report of share repurchases completed as planned
 0000745732-26-000003,13,4.0,none,"Larger repurchase authorization and 10% dividend increase, measured language"
-0000745732-26-000003,14,,,
-0000745732-26-000003,15,,,
-0000745732-26-000003,16,,,
-0000745732-26-000025,0,,,
-0000745732-26-000025,1,,,
-0000745732-26-000025,3,,,
-0000745732-26-000025,6,,,
-0000745732-26-000025,9,,,
-0000745732-26-000025,11,,,
-0000745732-26-000025,12,,,
-0000745732-26-000038,0,,,
-0000745732-26-000038,3,,,
-0000745732-26-000038,4,,,
-0000745732-26-000038,5,,,
-0000745732-26-000038,6,,,
-0000745732-26-000038,7,,,
-0000745732-26-000038,9,,,
-0000745732-26-000038,10,,,
-0000745732-26-000038,12,,,
-0000745732-26-000038,13,,,
+0000745732-26-000003,14,4.0,none,Reaffirms commitment to shareholder returns via increased buybacks and dividend.
+0000745732-26-000003,15,4.0,none,"Solid momentum and encouraging spring start, with forecasts given but not changed."
+0000745732-26-000003,16,4.0,none,"Proud of progress, encouraged and confident about the year ahead."
+0000745732-26-000025,0,5.0,none,Headline describes results as robust.
+0000745732-26-000025,1,4.0,raised,Solid second-quarter guidance and an increased fiscal-year outlook.
+0000745732-26-000025,3,5.0,none,Sales up 21% with very robust 17% comparable store sales growth.
+0000745732-26-000025,6,5.0,none,"Outstanding results and superb execution, with broad-based strength."
+0000745732-26-000025,9,3.0,none,"Factual buyback disclosure, stating the company is on track."
+0000745732-26-000025,11,5.0,raised,Raises same-store sales and EPS outlook after strong first quarter.
+0000745732-26-000025,12,5.0,none,Very strong start with the organization executing at a high level.
+0000745732-26-000038,0,5.0,none,Headline describes second-quarter results as strong.
+0000745732-26-000038,3,5.0,none,Operating profit and margin gains well above plan.
+0000745732-26-000038,4,5.0,none,"EPS well above guidance range, though partly from one-time refunds."
+0000745732-26-000038,5,4.0,none,Store openings completed and store opening plan increased.
+0000745732-26-000038,6,5.0,none,Stellar growth and deep pride in team's outstanding results.
+0000745732-26-000038,7,4.0,none,Confident the actions are driving performance and can build on success.
+0000745732-26-000038,9,5.0,none,Robust 17% sales growth and sharply higher net income and EPS.
+0000745732-26-000038,10,3.0,none,Neutral disclosure quantifying the tariff refund benefit.
+0000745732-26-000038,12,4.0,raised,Building momentum and raised Q3 and Q4 outlook despite tougher comparisons.
+0000745732-26-000038,13,4.0,raised,"Increases full-year EPS projections and store plans, encouraged by expansion success."
 0000745732-26-000047,3,4.0,none,Margin rose 70 bps and beat the company's own planned range.
 0000745732-26-000047,5,3.0,none,Factual count of store openings completing the annual plan.
 0000745732-26-000047,6,5.0,none,CEO is 'extremely pleased' and 'encouraged' by broad-based strength.

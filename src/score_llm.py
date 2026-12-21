@@ -94,7 +94,11 @@ def call_api(texts, retries=6):
             "messages": [{"role": "user", "content": build_prompt(texts)}]}
     headers = {"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"}
     for attempt in range(retries):
-        r = requests.post(API_URL, headers=headers, json=body, timeout=120)
+        try:
+            r = requests.post(API_URL, headers=headers, json=body, timeout=120)
+        except (requests.ConnectionError, requests.Timeout):
+            time.sleep(min(60, 2 ** attempt * 3))  # dropped connection or slow network: wait, then retry
+            continue
         if r.status_code == 200:
             data = r.json()
             text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
@@ -103,7 +107,8 @@ def call_api(texts, retries=6):
             time.sleep(min(60, 2 ** attempt * 3))
             continue
         raise SystemExit(f"API error {r.status_code}: {r.text[:300]}")
-    raise SystemExit("The API kept refusing requests (rate limit or overload). Try again later.")
+    raise SystemExit("The API could not be reached after several tries (network, rate limit or overload). "
+                     "Everything scored so far is saved; run the same command again later to continue.")
 
 
 def score_batch(texts):

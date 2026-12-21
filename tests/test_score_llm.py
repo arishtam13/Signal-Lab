@@ -43,3 +43,24 @@ def test_documents_scale_and_change():
     assert docs.loc["A1", "llm_new"] == 1.0
     assert docs.loc["A2", "llm_new"] == -0.75
     assert docs.loc["A2", "llm_new_change"] == -1.75 and docs.loc["A2", "guidance_lowered"]
+
+
+def test_dropped_connection_is_retried(monkeypatch):
+    import requests
+    calls = []
+
+    class OK:
+        status_code = 200
+        def json(self):
+            return {"content": [{"type": "text", "text": "[]"}], "usage": {}}
+
+    def flaky(*a, **k):
+        calls.append(1)
+        if len(calls) == 1:
+            raise requests.ConnectionError("Remote end closed connection without response")
+        return OK()
+
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
+    monkeypatch.setattr(sl.requests, "post", flaky)
+    monkeypatch.setattr(sl.time, "sleep", lambda s: None)
+    assert sl.call_api(["x"])["text"] == "[]" and len(calls) == 2
