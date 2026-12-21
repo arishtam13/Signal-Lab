@@ -9,6 +9,7 @@ Abnormal return = the stock's return minus the S&P 500's (SPY) over the same day
     ar_2d   close of day -1 to close of day +1   (main measure, as pre-registered)
     ar_1d   close of day -1 to close of day 0
     ar_5d   close of day -1 to close of day +5   (does the move keep going or reverse?)
+    ar_drift close of day +1 to close of day +20 (after the reaction: once the surprise is priced in)
 
 Usage (from the project folder):
     python src/reactions.py
@@ -56,11 +57,14 @@ def build():
         row = {"ticker": r.ticker, "accession": r.accession, "filing_date": r.filing_date,
                "accepted_ny": r.accepted.tz_convert("America/New_York").strftime("%Y-%m-%d %H:%M"),
                "day0": days[i0].strftime("%Y-%m-%d") if i0 < len(days) else None}
-        if r.ticker in wide and 1 <= i0 and i0 + 5 < len(days):
+        if r.ticker in wide and 1 <= i0:
             p, m = wide[r.ticker].values, wide[MARKET].values
-            for name, end in (("ar_1d", i0), ("ar_2d", i0 + 1), ("ar_5d", i0 + 5)):
-                stock, market = p[end] / p[i0 - 1] - 1, m[end] / m[i0 - 1] - 1
-                row[name] = stock - market if np.isfinite(stock) else np.nan
+            windows = (("ar_1d", i0 - 1, i0), ("ar_2d", i0 - 1, i0 + 1), ("ar_5d", i0 - 1, i0 + 5),
+                       ("ar_drift", i0 + 1, i0 + 20))   # drift: after the reaction, day +1 close to day +20 close
+            for name, start, end in windows:
+                if end < len(days):
+                    stock, market = p[end] / p[start] - 1, m[end] / m[start] - 1
+                    row[name] = stock - market if np.isfinite(stock) else np.nan
         rows.append(row)
     out = pd.DataFrame(rows)
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -69,7 +73,7 @@ def build():
     ok = out["ar_2d"].notna()
     print(f"Reactions for {ok.sum():,} of {len(out):,} releases saved to {OUT}")
     if (~ok).sum():
-        print(f"   no reaction for {(~ok).sum()} (mostly the most recent releases: day +5 hasn't happened yet)")
+        print(f"   no reaction for {(~ok).sum()} releases")
     pre = pd.to_datetime(out["accepted_ny"]).dt.hour < 9
     print(f"   {pre.mean():.0%} filed before the open, {(pd.to_datetime(out['accepted_ny']).dt.hour >= CLOSE).mean():.0%} after the close")
     a = out.loc[ok, "ar_2d"]
