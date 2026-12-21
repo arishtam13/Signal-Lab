@@ -2,7 +2,31 @@
 
 Does a change in the tone of a company's earnings release predict how its stock reacts, beyond what the reported numbers explain? This project scores 1,789 earnings releases from 75 S&P 500 companies (January 2021 onward) with three methods: a finance dictionary, FinBERT and a large language model. It grades each against hand-labeled passages and tests the scores against two-day abnormal stock returns.
 
-**Status:** weeks 1–2 done: 1,789 earnings releases collected for all 75 companies (median 24 per company). Week 3 done: 1,788 of 1,789 releases and 1,744 of 1,792 MD&A sections cleaned into 343,569 paragraphs, each flagged new or repeated vs. last quarter. (Missing MD&As are mostly 10-Ks that place MD&A in a separate annual-report exhibit.) Next: tone scoring.
+**Status:** analysis complete (weeks 1–6). Interactive results page: `site/signal-lab.html`.
+
+## Results
+
+**When management's tone becomes more confident than last quarter, the stock does better over the next two days, beyond what the reported numbers, guidance and analyst expectations explain.**
+
+| | Dictionary (Loughran-McDonald) | FinBERT | AI model (Claude Haiku 5.5) |
+| --- | --- | --- | --- |
+| Agreement with 99 hand-labeled paragraphs (rank correlation) | 0.34 | 0.68 | 0.68 |
+| Effect of a 1 SD shift toward confidence on 2-day abnormal return | +0.23 pp (p = 0.10) | **+0.50 pp (p = 0.007)** | **+0.51 pp (p = 0.004)** |
+| ... also controlling for the EPS surprise vs. analyst estimates | +0.13 pp (p = 0.32) | **+0.41 pp (p = 0.020)** | **+0.37 pp (p = 0.034)** |
+| 2021–2024 only | +0.14 pp (p = 0.38) | **+0.54 pp (p = 0.033)** | **+0.48 pp (p = 0.048)** |
+| 2025–2026 only | +0.40 pp (p = 0.11) | +0.42 pp (p = 0.12) | +0.56 pp (p = 0.06) |
+| Drift, days +2 to +20 | +0.05 pp (p = 0.75) | −0.23 pp (p = 0.17) | −0.19 pp (p = 0.26) |
+
+Regressions control for revenue growth, EPS change, guidance raised/lowered, sector and calendar quarter, with standard errors clustered by company. The most-confident fifth of tone shifts beat the most-cautious fifth by about 1.1–1.2 percentage points over two days after controls.
+
+**Reading it honestly**
+- The methods that agree best with human judgment are the ones that predict returns; the word list does worst on both tests.
+- About a quarter of the effect overlaps with the earnings surprise; three quarters remain.
+- FinBERT and the AI model carry largely the same signal (in one regression, each falls to about +0.31 pp, neither significant).
+- **Pre-registered check not met:** the effect keeps its sign and size in 2025–2026, but that period alone (≈525 releases) is not significant at 5%. More companies would settle it.
+- With a stricter threshold for testing three methods (p < 0.017), both AI methods pass in the main test but not once analyst expectations are added.
+- No drift after day 2: the market absorbs the information quickly.
+- Known blind spot: guidance cut only in the numbers, inside last quarter's unchanged sentence (e.g. lululemon, June 2025), is invisible to tone methods.
 
 ## Pre-registration
 
